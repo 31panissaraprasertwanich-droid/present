@@ -342,47 +342,37 @@ tr.hot td{background:rgba(194,65,12,.08)}
 <section class="slide" data-title="เปิดเรื่อง: ไฟดับ 1 ชั่วโมง">
 <div class="kicker a">00 · เปิดเรื่อง</div>
 <h2 class="a d1">ไฟดับนอกแผนเพียง <span class="amber">1 ชั่วโมง</span> แต่เรายังบำรุงรักษาเหมือน <span class="cyan">รถเข้าศูนย์ทุก 10,000 กม.</span></h2>
-<div class="grid" style="grid-template-columns:1fr 1fr;gap:32px"><div class="card glow a d2" style="padding:18px 22px"><b class="amber" style="font-size:22px">นิคมฯ บางปู: เดินสายการผลิต 24 ชม.</b><p style="font-size:20px;margin-top:6px">โรงงานเดินสายการผลิต 24 ชม. พึ่งหม้อแปลงที่เป็น “หัวใจ” ของระบบ — หยุดนอกแผนชั่วโมงเดียว สินค้าเสียหาย ระบบไอทีสะดุด</p></div><div class="card a d3" style="padding:18px 22px"><b class="cyan" style="font-size:22px">Time-Based PM = เช็กตามรอบเวลา</b><p style="font-size:20px;margin-top:6px">รถส่วนตัว: เช็กตามรอบแค่เสียเงินบ่อยขึ้น · หม้อแปลง: ทำพร้อมกันทุกเครื่อง บางชิ้น <b>เสื่อมเงียบๆ แล้วพังก่อนถึงรอบ</b></p></div></div>
+<div class="grid" style="grid-template-columns:1.05fr 0.95fr;gap:28px;align-items:stretch">
+  <div class="card glow a d2" style="padding:24px 28px;display:flex;flex-direction:column;justify-content:space-between">
+    <div>
+      <div class="no num amber" style="font-weight:700;letter-spacing:.08em;margin-bottom:8px">IMPACT · ผลกระทบต่อนิคมอุตสาหกรรมบางปู</div>
+      <b style="font-size:24px;color:var(--ink)">เดินสายการผลิตต่อเนื่อง 24 ชั่วโมง</b>
+      <p style="font-size:20px;margin-top:10px">หม้อแปลงกำลัง <b>115/24 kV 60 MVA</b> คือหัวใจของระบบจ่ายไฟ — หากหยุดนอกแผนเพียง <b>1 ชั่วโมง</b>:</p>
+      <ul class="dots" style="margin-top:12px">
+        <li style="font-size:19.5px"><b>สายการผลิตหยุดชะงัก:</b> วัตถุดิบระหว่างผลิต (WIP) เสียหายทั้งล็อต</li>
+        <li style="font-size:19.5px"><b>ระบบควบคุมและไอทีสะดุด:</b> ต้องใช้เวลา Restart เครื่องจักรใหม่</li>
+        <li style="font-size:19.5px"><b>ความเสี่ยงซ่อมฉุกเฉิน:</b> ต้นทุนสูงและใช้เวลาจัดหาอะไหล่นาน</li>
+      </ul>
+    </div>
+  </div>
+  <div class="grid a d3" style="gap:18px">
+    <div class="card" style="padding:22px 26px">
+      <div class="no num cyan" style="font-weight:700;letter-spacing:.08em;margin-bottom:6px">CURRENT PRACTICE · วิธีดูแลแบบเดิม</div>
+      <b style="font-size:23px">Time-Based PM = เช็กตามปฏิทิน</b>
+      <p style="font-size:19.5px;margin-top:8px">บำรุงรักษาทุกเครื่องพร้อมกันทุก <b>12 เดือน</b> เหมือนเอารถเข้าศูนย์ทุก 10,000 กม. โดยไม่แยกแยะสภาพจริงของแต่ละเครื่อง</p>
+    </div>
+    <div class="card" style="padding:22px 26px;border-left:5px solid var(--amber)">
+      <div class="no num amber" style="font-weight:700;letter-spacing:.08em;margin-bottom:6px">HIDDEN RISK · จุดบอดที่ซ่อนอยู่</div>
+      <b style="font-size:23px">ทำเกินในจุดที่ดี · พลาดจุดที่กำลังเสื่อม</b>
+      <p style="font-size:19.5px;margin-top:8px">ชิ้นส่วนที่ยังแข็งแรงถูกถอดตรวจโดยไม่จำเป็น ขณะที่จุดวิกฤตบางจุด <b>เสื่อมเงียบๆ แล้วพังก่อนถึงรอบถัดไป</b></p>
+    </div>
+  </div>
+</div>
 <div class="foot"><span>ถึงเวลาเปลี่ยนจาก “ทำตามปฏิทิน” เป็น “ทำตามความเสี่ยง”</span><span></span></div>
 </section>
 
 <!-- 2 WHY HERE & WHY POWER TRANSFORMER -->
-<section class="slide" data-title="เหตุผลที่เลือกพื้นที่และหม้อแปลง">
-  <div class="kicker a">01 · ที่มาและเหตุผลในการเลือกศึกษา</div>
-  <h2 class="a d1">ทำไมเริ่มที่<span class="amber">นิคมฯ บางปู</span> และทำไมเลือก<span class="cyan">หม้อแปลงไฟฟ้ากำลัง</span>?</h2>
-  <div class="grid" style="grid-template-columns:1fr 1fr;gap:32px">
-    <div class="card glow a d2" style="display:flex;flex-direction:column;justify-content:space-between">
-      <div>
-        <div class="no num amber" style="font-weight:700;letter-spacing:.1em">01 · ทำไมเริ่มที่สถานีย่อยคอต่อ &amp; แพรกษา</div>
-        <h3 style="font-size:28px;margin-top:10px">พื้นที่นำร่อง (Pilot) โหลดอุตสาหกรรมความสำคัญสูง</h3>
-        <ul class="dots" style="margin-top:16px">
-          <li style="font-size:20px"><b>จ่ายไฟนิคมฯ บางปู:</b> ผู้ใช้ไฟรายใหญ่ ต้องเดินเครื่องต่อเนื่อง</li>
-          <li style="font-size:20px"><b>โหลดใกล้พิกัด:</b> คอต่อ 95 · แพรกษา 90 MVA ใช้ N-1 (ต้องทำงาน ≥ 2 ใน 3 เครื่อง)</li>
-          <li style="font-size:20px"><b>พร้อมขยายผล:</b> SR 350 รายการ (ตั้งแต่ปี 2560) · ผลน้ำมัน 3 ปี (2567–2569)</li>
-        </ul>
-      </div>
-      <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--line);display:flex;gap:24px">
-        <div><span class="mid num cyan" style="font-size:34px">2</span> <span class="mute" style="font-size:17px">สถานีย่อยหลัก</span></div>
-        <div><span class="mid num amber" style="font-size:34px">95 / 90</span> <span class="mute" style="font-size:17px">MVA โหลดสูงสุด</span></div>
-      </div>
-    </div>
-    <div class="card a d3" style="display:flex;flex-direction:column;justify-content:space-between">
-      <div>
-        <div class="no num cyan" style="font-weight:700;letter-spacing:.1em">02 · ทำไมเลือกหม้อแปลงไฟฟ้ากำลัง</div>
-        <h3 style="font-size:28px;margin-top:10px">อุปกรณ์หลัก (Main Equipment) ที่วิกฤตที่สุดในสถานี</h3>
-        <ul class="dots" style="margin-top:16px">
-          <li style="font-size:20px"><b>หัวใจของสถานี (115/24 kV · 60 MVA):</b> ชำรุดนอกแผน กระทบผู้ใช้ไฟเป็นวงกว้าง</li>
-          <li style="font-size:20px"><b>มูลค่าสูง จัดหาทดแทนนาน</b> เปลี่ยนทันทีไม่ได้</li>
-          <li style="font-size:20px"><b>เสื่อมสะสม แต่ติดตามได้:</b> ใช้ DGA และคุณภาพน้ำมันพยากรณ์ก่อนเกิดเหตุ (CBM/PdM)</li>
-        </ul>
-      </div>
-      <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--line);display:flex;gap:24px">
-        <div><span class="mid num" style="font-size:34px">6</span> <span class="mute" style="font-size:17px">เครื่อง (115/24 kV)</span></div>
-        <div><span class="mid num" style="font-size:34px">60</span> <span class="mute" style="font-size:17px">MVA พิกัดต่อเครื่อง</span></div>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 <!-- 2B LEGACY WORKFLOW (AS-IS vs TO-BE) -->
 
@@ -394,53 +384,28 @@ tr.hot td{background:rgba(194,65,12,.08)}
   <div class="a d2" style="margin-bottom:14px">
     <div style="font:600 17px 'Space Grotesk',sans-serif;color:#d63a2f;letter-spacing:.08em;margin-bottom:8px">AS-IS · กระบวนการวางแผนบำรุงรักษาเดิม</div>
     <div class="flow">
-      <div class="step" style="padding:18px 18px"><div class="no" style="color:#d63a2f">ขั้นที่ 1 · เก็บข้อมูล</div><h3 style="font-size:20px">แยกคนละระบบ</h3><p style="font-size:17.5px">ประวัติซ่อมอยู่ใน CMMS (350 SR) ส่วนผลแล็บ DGA/น้ำมันแยกเก็บในไฟล์ Excel</p></div>
+      <div class="step" style="padding:18px 18px"><div class="no" style="color:#d63a2f">ขั้นที่ 1 · เก็บข้อมูล</div><h3 style="font-size:20px">แยกคนละระบบ</h3><p style="font-size:17.5px">CMMS (350 SR) แยกจากผลแล็บใน Excel</p></div>
       <div class="arrow">→</div>
-      <div class="step" style="padding:18px 18px"><div class="no" style="color:#d63a2f">ขั้นที่ 2 · วิเคราะห์สภาพ</div><h3 style="font-size:20px">ดูค่าเดี่ยว ณ วันตรวจ</h3><p style="font-size:17.5px">ดูผลทดสอบรายครั้ง ยังไม่คำนวณอัตราเสื่อม (ΔHI/ปี) และไม่เชื่อมกับความสำคัญในระบบ (IC)</p></div>
+      <div class="step" style="padding:18px 18px"><div class="no" style="color:#d63a2f">ขั้นที่ 2 · วิเคราะห์สภาพ</div><h3 style="font-size:20px">ดูค่าเดี่ยว ณ วันตรวจ</h3><p style="font-size:17.5px">ดูผลรายครั้ง ไม่ดูอัตราเสื่อม ไม่ดู IC</p></div>
       <div class="arrow">→</div>
-      <div class="step" style="padding:18px 18px"><div class="no" style="color:#d63a2f">ขั้นที่ 3 · จัดแผน PM</div><h3 style="font-size:20px">รอบเวลาเดียวกันทุกเครื่อง</h3><p style="font-size:17.5px">กำหนด PM ทุก 12 เดือนเหมือนกันทั้ง 6 เครื่อง (60 รายการ/ปี) ไม่ว่าผลทดสอบดีหรือแย่</p></div>
+      <div class="step" style="padding:18px 18px"><div class="no" style="color:#d63a2f">ขั้นที่ 3 · จัดแผน PM</div><h3 style="font-size:20px">รอบเวลาเดียวกันทุกเครื่อง</h3><p style="font-size:17.5px">PM ทุก 12 เดือนเหมือนกันทั้ง 6 เครื่อง (60 ครั้ง/ปี)</p></div>
       <div class="arrow">→</div>
-      <div class="step" style="padding:18px 18px;border-color:rgba(224,69,58,.45)"><div class="no" style="color:#d63a2f">ผลลัพธ์ที่เกิด</div><h3 style="font-size:20px">ใช้เวลานาน &amp; เสี่ยงไม่ตรงจุด</h3><p style="font-size:17.5px">ทบทวนแผนด้วยมือ ~<b>201.8 นาที/เครื่อง</b> · Over-maintenance จุดดี / Under-maintenance จุดเสี่ยง</p></div>
+      <div class="step" style="padding:18px 18px;border-color:rgba(224,69,58,.45)"><div class="no" style="color:#d63a2f">ผลลัพธ์ที่เกิด</div><h3 style="font-size:20px">ใช้เวลานาน &amp; เสี่ยงไม่ตรงจุด</h3><p style="font-size:17.5px">ทบทวนด้วยมือ ~<b>201.8 นาที/เครื่อง</b> · ทำเกินจุดดี ขาดจุดเสี่ยง</p></div>
     </div>
   </div>
   <div class="a d3" style="margin-top:16px">
     <div style="font:600 17px 'Space Grotesk',sans-serif;color:#1a9356;letter-spacing:.08em;margin-bottom:8px">TO-BE · แนวทางปรับแก้ด้วยเว็บแอป RCM CORE</div>
     <div class="flow">
-      <div class="step" style="padding:18px 18px;border-color:rgba(31,157,92,.4)"><div class="no" style="color:#1a9356">รวมข้อมูลอัตโนมัติ</div><h3 style="font-size:20px">นำเข้า CMMS + ผลแล็บ</h3><p style="font-size:17.5px">คัด CM Priority 1 และเชื่อมผลทดสอบน้ำมันทุกปีเข้าฐานข้อมูลเดียว</p></div>
+      <div class="step" style="padding:18px 18px;border-color:rgba(31,157,92,.4)"><div class="no" style="color:#1a9356">รวมข้อมูลอัตโนมัติ</div><h3 style="font-size:20px">นำเข้า CMMS + ผลแล็บ</h3><p style="font-size:17.5px">CM Priority 1 + ผลน้ำมัน ในฐานเดียว</p></div>
       <div class="arrow" style="color:#1a9356">→</div>
-      <div class="step" style="padding:18px 18px;border-color:rgba(31,157,92,.4)"><div class="no" style="color:#1a9356">คำนวณ 3 มิติพร้อมกัน</div><h3 style="font-size:20px">R(t)/IC + HI/ΔHI + FMEA</h3><p style="font-size:17.5px">จัดลำดับเครื่องตามความเสี่ยงและ IC พร้อมให้ผลแล็บปรับคะแนน O ใน RPN อัตโนมัติ</p></div>
+      <div class="step" style="padding:18px 18px;border-color:rgba(31,157,92,.4)"><div class="no" style="color:#1a9356">คำนวณ 3 มิติพร้อมกัน</div><h3 style="font-size:20px">R(t)/IC + HI/ΔHI + FMEA</h3><p style="font-size:17.5px">จัดลำดับตามความเสี่ยง + IC · ผลแล็บปรับ O อัตโนมัติ</p></div>
       <div class="arrow" style="color:#1a9356">→</div>
-      <div class="step glow" style="padding:18px 18px"><div class="no">ผลลัพธ์หลังปรับแก้</div><h3 style="font-size:20px">แผนตามความเสี่ยง &amp; เร็วขึ้น</h3><p style="font-size:17.5px">เพิ่มความถี่จุดวิกฤต · ลดงานเกินจำเป็น (60 → 26.75 ครั้ง/ปี) · ทบทวนเหลือ <b>42.0 นาที/เครื่อง</b></p></div>
+      <div class="step glow" style="padding:18px 18px"><div class="no">ผลลัพธ์หลังปรับแก้</div><h3 style="font-size:20px">แผนตามความเสี่ยง &amp; เร็วขึ้น</h3><p style="font-size:17.5px">เพิ่มจุดวิกฤต · ลดจำนวนครั้งเชิงทฤษฎี (60 → 26.75) · ทบทวน <b>42.0 นาที</b></p></div>
     </div>
   </div>
 </section>
 
-<section class="slide" data-title="ความเป็นมาของปัญหา">
-  <div class="kicker a">01 · ข้อจำกัดที่พบจากระบบเดิม</div>
-  <h2 class="a d1">4 ข้อจำกัดเชิงข้อมูลและการวางแผนที่ต้องแก้ไข</h2>
-  <div class="grid" style="grid-template-columns:1.05fr 1fr;gap:40px">
-    <div class="grid" style="gap:20px">
-      <div class="card glow a d2">
-        <h3 style="font-size:26px">ช่องว่างระหว่าง <span class="amber">ข้อมูลที่มี</span> กับ <span class="cyan">การตัดสินใจ</span></h3>
-        <p style="font-size:20.5px;margin-top:8px">แม้หน่วยงานจะมีระบบ CMMS และผลการทดสอบน้ำมันในห้องปฏิบัติการครบถ้วน แต่ข้อมูลยังไม่ได้ถูกเชื่อมโยงเชิงวิศวกรรมเพื่อตอบคำถามว่า <b>“เครื่องไหนเสี่ยงสุด”</b> และ <b>“ควรปรับแผนงานอย่างไร”</b></p>
-      </div>
-      <div class="grid a d3" style="grid-template-columns:1fr 1fr;gap:20px">
-        <div class="card"><div class="mid cyan"><span class="count" data-to="6">0</span></div><div class="label">หม้อแปลง 115/24 kV · 60 MVA ใน 2 สถานีย่อย (คอต่อ · แพรกษา)</div></div>
-        <div class="card"><div class="mid"><span class="count" data-to="350">0</span></div><div class="label">รายการ Service Request ใน CMMS ที่ยังไม่ได้ใช้วิเคราะห์ความเสี่ยง</div></div>
-      </div>
-    </div>
-    <div class="a d4">
-      <h3 style="color:var(--mute);font-size:20px;font-weight:500;margin-bottom:14px">ข้อจำกัดที่พบระหว่างปฏิบัติงาน</h3>
-      <div class="grid" style="gap:14px">
-        <div class="card" style="padding:18px 22px;display:flex;gap:18px"><span class="num amber" style="font-size:28px;font-weight:700">1</span><p style="font-size:21px">แผน PM ใช้<b>รอบเวลาเดียวกันทุกเครื่อง</b> ไม่ว่าผลทดสอบน้ำมันจะดีหรือแย่</p></div>
-        <div class="card" style="padding:18px 22px;display:flex;gap:18px"><span class="num amber" style="font-size:28px;font-weight:700">2</span><p style="font-size:21px">Service Request บอก Priority แต่<b>ไม่ระบุว่างานใดทำให้หยุดจ่ายไฟ</b></p></div>
-        <div class="card" style="padding:18px 22px;display:flex;gap:18px"><span class="num amber" style="font-size:28px;font-weight:700">3</span><p style="font-size:21px">ผล DGA เก็บต่อเนื่องตั้งแต่ปี 2567 · <b>แนวโน้มมีเพียง 3 ปี</b></p></div>
-        <div class="card" style="padding:18px 22px;display:flex;gap:18px"><span class="num amber" style="font-size:28px;font-weight:700">4</span><p style="font-size:21px">ยังไม่มีเครื่องมือที่<b>รวมผลทดสอบ ประวัติงาน และความสำคัญต่อระบบ</b>ไว้ที่เดียว</p></div>
-      </div>
-    </div>
-  </div>
-  
-</section>
+
 
 <!-- 3 OBJECTIVES & SCOPE -->
 <section class="slide" data-title="วัตถุประสงค์และขอบเขต" data-refs="2,3">
@@ -449,18 +414,18 @@ tr.hot td{background:rgba(194,65,12,.08)}
   <div class="grid" style="grid-template-columns:1fr 1fr;gap:28px">
     <div class="card a d2"><div class="no num amber" style="font-weight:700;letter-spacing:.1em">OBJECTIVE 1 · วิเคราะห์เชิงวิศวกรรม</div>
       <h3 style="margin-top:10px">วิเคราะห์ FMEA · ประเมิน R(t) · ระบุหม้อแปลงที่มีผลต่อระบบมากที่สุด</h3>
-      <p style="font-size:20px">ตามแนวคิด RCM (IEC 60300-3-11, RCM II ของ Moubray) เพื่อใช้ในระบบสนับสนุนการตัดสินใจ</p></div>
+      <p style="font-size:20px">ตามแนวคิด RCM (IEC 60300-3-11)</p></div>
     <div class="card a d3"><div class="no num amber" style="font-weight:700;letter-spacing:.1em">OBJECTIVE 2 · พัฒนาเครื่องมือ DSS</div>
       <h3 style="margin-top:10px">พัฒนาเว็บแอปพลิเคชันระบบสนับสนุนการตัดสินใจ (DSS)</h3>
-      <p style="font-size:20px">แสดง HI · อัตราการลดลงของ HI · ระดับความเสี่ยง ร่วมกับดัชนี IC เพื่อจัดลำดับงานบำรุงรักษา</p></div>
+      <p style="font-size:20px">แสดง HI · ΔHI · ความเสี่ยง · IC เพื่อจัดลำดับงาน</p></div>
   </div>
   <div class="grid a d4" style="grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px">
-    <div class="card" style="padding:20px"><div class="mid num cyan">6 <span style="font-size:22px">เครื่อง</span></div><div class="label"><b>ขอบเขตอุปกรณ์:</b> หม้อแปลง 115/24 kV (60 MVA) คอต่อ 3 เครื่อง · แพรกษา 3 เครื่อง</div></div>
-    <div class="card" style="padding:20px"><div class="mid num">4 <span style="font-size:22px">ระบบย่อย</span></div><div class="label"><b>ขอบเขต FMEA (10 FM):</b> ฉนวน · OLTC · บูชชิ่ง · ระบายความร้อน (รวม 60 รายการ)</div></div>
-    <div class="card" style="padding:20px"><div class="mid num">2560<span style="font-size:26px">→69</span></div><div class="label"><b>ขอบเขตข้อมูลความเชื่อถือได้:</b> Service Request 350 รายการ (คัด CM Priority 1 = 47 ครั้ง)</div></div>
-    <div class="card" style="padding:20px"><div class="mid num">2567–69</div><div class="label"><b>ขอบเขตข้อมูลสภาพ (3 ปี):</b> ผล DGA + คุณภาพน้ำมัน 36 ชุด · HI ประเมินเฉพาะระบบฉนวน</div></div>
+    <div class="card" style="padding:20px"><div class="mid num cyan">6 <span style="font-size:22px">เครื่อง</span></div><div class="label"><b>อุปกรณ์:</b> 115/24 kV 60 MVA · คอต่อ 3 · แพรกษา 3</div></div>
+    <div class="card" style="padding:20px"><div class="mid num">4 <span style="font-size:22px">ระบบย่อย</span></div><div class="label"><b>FMEA:</b> ฉนวน · OLTC · บูชชิ่ง · ระบายความร้อน (60 รายการ)</div></div>
+    <div class="card" style="padding:20px"><div class="mid num">2560<span style="font-size:26px">→69</span></div><div class="label"><b>ความเชื่อถือได้:</b> SR 350 รายการ (CM P1 = 47)</div></div>
+    <div class="card" style="padding:20px"><div class="mid num">2567–69</div><div class="label"><b>สภาพ 3 ปี:</b> DGA + น้ำมัน 36 ชุด · HI เฉพาะระบบฉนวน</div></div>
   </div>
-  <div class="foot"><span class="sim">⚠︎ หน่วยงานไม่อนุญาตเผยแพร่ข้อมูลจริง — ผลทั้งหมดในการนำเสนอนี้คำนวณจากข้อมูลจำลองที่คงโครงสร้างข้อมูลจริง (ไม่รวมสายส่ง บัส ฟีดเดอร์ และการนำแผนลงปฏิบัติจริง)</span><span></span></div>
+  <div class="foot"><span class="sim" style="background:#fff3e6;color:#9a3412;border:1px solid #f5b78a;padding:6px 14px;border-radius:6px;font-weight:600">⚠︎ ผลทั้งหมดคำนวณจากข้อมูลจำลอง (หน่วยงานไม่อนุญาตเผยแพร่ข้อมูลจริง) · ไม่รวมสายส่ง บัส ฟีดเดอร์</span><span></span></div>
 </section>
 
 <!-- RCM THEORY -->
@@ -475,35 +440,15 @@ tr.hot td{background:rgba(194,65,12,.08)}
     <div class="a d3">
       <h3 style="font-size:20px;color:var(--mute);font-weight:500;margin-bottom:10px">6 รูปแบบความล้มเหลว (Nowlan &amp; Heap) <span class="dim" style="font-size:16px">· ชี้เพื่อดูคำอธิบาย</span></h3>
       <div id="fpat" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px"></div>
-      <div class="card" id="fpatInfo" style="margin-top:14px;padding:16px 20px;min-height:96px"><p style="font-size:19px">ความล้มเหลวจำนวนมาก<b class="amber">ไม่ได้ขึ้นกับอายุ</b> การทำ PM ตามรอบเวลาจึงไม่ได้ลดความเสี่ยงเสมอ — ต้องเลือกงานตามรูปแบบความล้มเหลวและสภาพจริง</p></div>
+      <div class="card" id="fpatInfo" style="margin-top:14px;padding:16px 20px;min-height:112px">
+  <p style="font-size:18.5px"><b class="amber">กลุ่มขึ้นกับอายุ (แบบ 1–3 · สีส้ม):</b> เสียถี่ช่วงแรก สึกหรอปลายอายุ หรือเสื่อมสะสม<br><b class="cyan">กลุ่มไม่ขึ้นกับอายุ (แบบ 4–6 · สีฟ้า):</b> อัตราเสียคงที่/สุ่มตลอดอายุ — <b>PM ตามปฏิทินไม่ช่วย</b> ต้องใช้การติดตามสภาพ (CBM/PdM)</p>
+</div>
     </div>
   </div>
 </section>
 
 <!-- DSS THEORY -->
-<section class="slide" data-title="ทฤษฎี: การตัดสินใจและ DSS" data-refs="25,27,28,29,30,32">
-  <div class="kicker a">02 · ทฤษฎีการตัดสินใจ & DSS</div>
-  <h2 class="a d1">ระบบ <span class="amber">เสนอ</span> — วิศวกร <span class="cyan">ตัดสิน</span></h2>
-  <div class="a d2" style="display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative">
-    <div class="sim4"><b>1 · Intelligence</b><span>รวบรวมข้อมูล</span><p>ผลทดสอบน้ำมัน + ประวัติ CMMS → คำนวณ <b>HI</b> และ <b>R(t)</b></p></div>
-    <div class="sim4"><b>2 · Design</b><span>ออกแบบทางเลือก</span><p><b>FMEA</b> กำหนดรูปแบบความล้มเหลวและทางเลือกของงาน</p></div>
-    <div class="sim4"><b>3 · Choice</b><span>เลือก</span><p>ตรรกะ <b>RCM</b> เลือกประเภทงาน + จัดลำดับด้วยความเสี่ยงและ <b>IC</b></p></div>
-    <div class="sim4 out"><b>4 · Implementation</b><span>นำไปปฏิบัติ</span><p>นำงานเข้าแผนขององค์กร <i>(นอกขอบเขต)</i></p></div>
-    <div class="simband"><span>เว็บแอปสนับสนุนขั้น 1–3</span><span class="mute">การตัดสินใจขั้นสุดท้ายเป็นของวิศวกร</span></div>
-  </div>
-  <div class="grid" style="grid-template-columns:1fr 1.25fr 1.1fr;gap:20px;margin-top:22px">
-    <div class="card a d3" style="padding:20px 22px"><div class="mute" style="font-size:16px">ประเภทปัญหา (Gorry &amp; Scott Morton)</div><h3 style="font-size:21px;margin:6px 0">กึ่งมีโครงสร้าง · ภายใต้ความเสี่ยง</h3><p style="font-size:18px">HI และ R(t) คำนวณตามสูตรได้ แต่การยืนยันสภาพและเลือกงานต้องใช้ดุลยพินิจวิศวกร — ความล้มเหลวเกิดแบบสุ่ม จึงตัดสินด้วยความน่าจะเป็น R(t)</p></div>
-    <div class="card a d4" style="padding:20px 22px"><div class="mute" style="font-size:16px">การตัดสินใจหลายเกณฑ์ (MCDM) ที่ใช้</div>
-      <div class="mc"><b>ถ่วงน้ำหนัก</b><span>HI = FF 0.348 · OQF 0.216 · PCF 0.436 (น้ำหนักจาก AHP)</span></div>
-      <div class="mc"><b>เรียงตามเกณฑ์</b><span>ระดับความเสี่ยง → แล้วจึง IC (Lexicographic)</span></div>
-      <div class="mc"><b>แผนภูมิตัดสินใจ</b><span>ตรรกะเลือกงาน RCM: RPN + D → CBM / PM / BM</span></div></div>
-    <div class="card a d5" style="padding:20px 22px"><div class="mute" style="font-size:16px">องค์ประกอบ DSS 4 ส่วน → ในเว็บแอป</div>
-      <div class="mc"><b>ข้อมูล</b><span>ETL: CMMS / Excel → คัด CM P1 → ช่วงเวลา</span></div>
-      <div class="mc"><b>แบบจำลอง</b><span>Weibull · RBD · HI · FMEA</span></div>
-      <div class="mc"><b>ความรู้</b><span>IEC 60599 · เกณฑ์ Tamma · SD-OPR-06-02</span></div>
-      <div class="mc"><b>ส่วนติดต่อผู้ใช้</b><span>เว็บ 3 ระดับ: บริหาร · ปฏิบัติการ · วิเคราะห์</span></div></div>
-  </div>
-</section>
+
 <!-- RELATED RESEARCH -->
 
 <!-- RESEARCH GAP -->
@@ -519,18 +464,18 @@ tr.hot td{background:rgba(194,65,12,.08)}
   <div class="kicker a">02 · ช่องว่างงานวิจัย → สิ่งที่โครงงานเติม</div>
   <h2 class="a d1">งานเดิมตอบได้ทีละคำถาม — <span class="amber">ยังไม่มีใครเชื่อมให้ครบ</span></h2>
   <div class="grid" style="gap:16px">
-    <div class="gap a d2"><div class="gl"><span class="gn">GAP 1</span><p>ประเมิน HI ส่วนใหญ่ดูแค่ค่า ณ วันทดสอบ <b>ไม่ดูว่าเสื่อมเร็วแค่ไหน</b></p><span class="gs">Jahromi et al. [37] · Naderian et al. [49] · คมกฤษฏ์ &amp; ปานจิต [47]</span></div><div class="ga">→</div><div class="gr"><b>ใช้ HI + อัตราการลดลงของ Tamma et al.</b><p>แยกเครื่องที่ค่ายังดีแต่เสื่อมเร็วได้ → ระดับความเสี่ยง</p></div></div>
-    <div class="gap a d3"><div class="gl"><span class="gn">GAP 2</span><p>ผลประเมินสภาพ <b>ไม่เชื่อมกับ FMEA ตามหลัก RCM</b> — รู้ว่าเครื่องไหนแย่ แต่ไม่รู้ว่าควรทำงานอะไรกับส่วนไหน</p><span class="gs">Schneider et al. [18] · Sripatawasumadee et al. [44]</span></div><div class="ga">→</div><div class="gr"><b>ผลแล็บ → คะแนน O ใน FMEA → เลือกงาน RCM</b><p>RPN ขยับตามผลทดสอบล่าสุดทุกครั้งที่มีผลใหม่</p></div></div>
-    <div class="gap a d4"><div class="gl"><span class="gn">GAP 3</span><p>งานที่ทำเป็นแดชบอร์ด <b>ไม่นำความสำคัญของหม้อแปลงในระบบมาจัดลำดับ</b></p><span class="gs">Sripatawasumadee et al. [44] · Bertling et al. (RCAM) [43]</span></div><div class="ga">→</div><div class="gr"><b>RBD 2-out-of-3 + ดัชนี IC</b><p>รวมทั้งโอกาสขัดข้องและตำแหน่งในระบบ (มีเครื่องสำรองหรือไม่)</p></div></div>
+    <div class="gap a d2"><div class="gl"><span class="gn">GAP 1</span><p>ประเมิน HI ส่วนใหญ่ดูแค่ค่า ณ วันทดสอบ <b>ไม่ดูว่าเสื่อมเร็วแค่ไหน</b></p><span class="gs">Jahromi et al. [37] · Naderian et al. [49] · คมกฤษฏ์ &amp; ปานจิต [47]</span></div><div class="ga">→</div><div class="gr"><b>ใช้ HI + อัตราการลดลงของ Tamma et al.</b><p>เห็นเครื่องที่ยังดีแต่เสื่อมเร็ว</p></div></div>
+    <div class="gap a d3"><div class="gl"><span class="gn">GAP 2</span><p>ผลประเมินสภาพ <b>ไม่เชื่อมกับ FMEA</b> — รู้ว่าแย่ แต่ไม่รู้ว่าควรทำอะไร</p><span class="gs">Schneider et al. [18] · Sripatawasumadee et al. [44]</span></div><div class="ga">→</div><div class="gr"><b>ผลแล็บ → คะแนน O ใน FMEA → เลือกงาน RCM</b><p>RPN ขยับตามผลล่าสุด</p></div></div>
+    <div class="gap a d4"><div class="gl"><span class="gn">GAP 3</span><p>แดชบอร์ดเดิม <b>ไม่ใช้ความสำคัญต่อระบบจัดลำดับ</b></p><span class="gs">Sripatawasumadee et al. [44] · Bertling et al. (RCAM) [43]</span></div><div class="ga">→</div><div class="gr"><b>RBD 2-out-of-3 + ดัชนี IC</b><p>รวมโอกาสขัดข้อง + ตำแหน่งในระบบ</p></div></div>
   </div>
-  <div class="card glow a d5" style="margin-top:20px;padding:16px 24px;display:flex;align-items:center;gap:18px"><span style="font-size:30px">⚡</span><p style="font-size:21px">โครงงานไม่ได้คิดสูตรใหม่ — ใช้สูตรและค่าน้ำหนักตามต้นฉบับ แต่ <b class="amber">เชื่อมเครื่องมือทั้งหมดเข้าด้วยกัน</b> ภายใต้ข้อกำหนดข้อมูลของ กฟน. และทำเป็นเว็บที่วิศวกรปรับคะแนนและยืนยันงานได้เอง</p></div>
+  <div class="card glow a d5" style="margin-top:20px;padding:16px 24px;display:flex;align-items:center;gap:18px"><span style="font-size:30px">⚡</span><p style="font-size:21px">ไม่ได้คิดสูตรใหม่ — แต่ <b class="amber">เชื่อมเครื่องมือทั้งหมดเข้าด้วยกัน</b> เป็นเว็บที่วิศวกรยืนยันงานได้เอง</p></div>
 </section>
 
 <!-- THEORY MAP -->
 <section class="slide" data-title="การเชื่อมโยงทฤษฎี" data-refs="2,4,8,11,16,17,27,52">
   <div class="kicker a">02 · กรอบแนวคิดเชิงทฤษฎี</div>
   <h2 class="a d1" style="margin-bottom:18px">3 คำถาม · 3 สายทฤษฎี → <span class="amber">1 การตัดสินใจ</span></h2>
-  <div class="a d2 tm-rcm">กรอบใหญ่: <b>RCM</b> (IEC 60300-3-11 · SAE JA1011) — กำหนดว่าต้องตอบอะไร</div>
+  <div class="a d2 tm-rcm">กรอบใหญ่: <b>RCM</b> — กำหนดว่าต้องตอบอะไร</div>
   <div class="tm" id="tm2">
     <div class="lane a d3" data-l="1">
       <div class="lq"><span class="ln">1</span><span>เครื่องไหน<b>สำคัญต่อระบบ</b>?</span></div>
@@ -550,15 +495,20 @@ tr.hot td{background:rgba(194,65,12,.08)}
       <div class="lc th">FMEA + ตรรกะ RCM<small>RPN + D</small></div><i>→</i>
       <div class="lc ot">ประเภทงาน<small>CBM · PM · BM</small></div>
     </div>
-    <div class="tm-link a d6" id="tmLink"><span>🔗 จุดเชื่อม: ผลแล็บสาย 2 ไปกำหนดคะแนน O ในสาย 3 → งานที่เลือกขยับตามผลทดสอบล่าสุด</span></div>
+    <div class="tm-link a d6" id="tmLink"><span>🔗 ผลแล็บสาย 2 → คะแนน O สาย 3</span></div>
     <div class="tm-merge a d6">
       <div class="mg"><small>รวมสาย 1 + 2</small><b>จัดลำดับเครื่อง</b><span>ดูความเสี่ยงก่อน แล้วจึงดู IC</span></div>
       <div class="mg"><small>รวมสาย 3</small><b>เลือกงานของแต่ละเครื่อง</b><span>วิศวกรยืนยันในเว็บแอป</span></div>
       <div class="mg final"><small>ผลการตัดสินใจ</small><b>KO-TR.1 ทำก่อน</b><span>FM-01 RPN 75 → DGA ทุก 2 สัปดาห์</span></div>
     </div>
   </div>
-  <div class="a d7" style="display:flex;justify-content:space-between;align-items:center;margin-top:14px">
-    <p class="mute" style="font-size:17px">เว็บแอป (DSS) รวมทั้ง 3 สาย · ผลแล็บใหม่เข้า → คำนวณใหม่อัตโนมัติ (Living Program)</p>
+  <div class="card a d7" style="margin-top:12px;padding:12px 18px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;font-size:16.5px">
+   <div><b class="cyan">R(t) + IC</b><br>ระบุความสำคัญของเครื่องต่อระบบและผลกระทบเมื่อขัดข้อง</div>
+   <div><b class="amber">HI + ΔHI</b><br>ประเมินสภาพปัจจุบันและแนวโน้มการเสื่อม</div>
+   <div><b style="color:#1a9356">FMEA + RCM</b><br>เลือกประเภทงานบำรุงรักษา โดยวิศวกรเป็นผู้ยืนยัน</div>
+  </div>
+  <div class="a d7" style="display:flex;justify-content:space-between;align-items:center;margin-top:10px">
+    <p class="mute" style="font-size:17px">เว็บแอปรวมทั้ง 3 สาย · ผลแล็บใหม่ → คำนวณใหม่อัตโนมัติ</p>
     <div style="display:flex;gap:8px"><button class="tbtn" id="tmPlay">▶ เล่าทีละขั้น</button><button class="tbtn" id="tmAll">ดูทั้งหมด</button></div>
   </div>
 </section>
@@ -593,10 +543,13 @@ tr.hot td{background:rgba(194,65,12,.08)}
   <h2 class="a d1">ความเชื่อถือได้จากการแจกแจงแบบไวบูลล์</h2>
   <div class="grid" style="grid-template-columns:1.1fr 1fr;gap:40px">
     <div>
-      <div class="formula a d2">R(t) = exp[ −(t / η)<sup>β</sup> ]<br><span class="mute">β ร่วมของกลุ่มจากกราฟไวบูลล์ · η รายเครื่อง</span></div>
+      <div class="formula a d2">R(t) = exp[ −(t / η)<sup>β</sup> ] &nbsp;<span style="background:#fff3e6;color:#9a3412;border:1px solid #f5b78a;padding:2px 10px;border-radius:6px;font-size:18px;font-weight:700">β = 1.36 · R² = 0.970</span><br><span class="mute">β &gt; 1 (Wear-out): ยิ่งเดินเครื่องนาน โอกาสซ่อมด่วนยิ่งเพิ่ม · η รายเครื่อง</span></div>
       <div class="formula a d3" style="margin-top:16px">R<sub>SS</sub> (2-out-of-3) = R₁R₂ + R₁R₃ + R₂R₃ − 2R₁R₂R₃<br>R<sub>sys</sub> = R<sub>SS,KO</sub> × R<sub>SS,PR</sub> <span class="mute">(อนุกรม)</span></div>
       <div class="formula a d4" style="margin-top:16px">I<sub>C,i</sub> = I<sub>B,i</sub> × (1 − R<sub>i</sub>) / (1 − R<sub>sys</sub>)</div>
       <p class="a d5" style="font-size:20px;margin-top:20px">โหลดสูงสุด คอต่อ 95 MVA · แพรกษา 90 MVA → ต้องทำงานอย่างน้อย <b class="amber">2 ใน 3 เครื่อง</b> (สมมติแต่ละเครื่องอิสระต่อกัน และถ่ายโอนโหลดได้ตามเกณฑ์ N-1)</p>
+     <div class="card a d6" style="margin-top:12px;padding:12px 16px;font-size:16px;line-height:1.4">
+      <b class="amber">เหตุผลและขอบเขตของ Weibull</b><br>ใช้กับช่วงเวลาระหว่างงานซ่อม (TBF) เพื่อจำลองอัตราการขัดข้องที่เปลี่ยนตามเวลา · β = 1.36 (&gt;1) สะท้อนแนวโน้มเพิ่มขึ้นในข้อมูลชุดนี้ · ใช้ CM Priority 1 เป็นตัวแทนการขัดข้องและใช้ β ร่วมทั้งกลุ่มตามข้อจำกัดข้อมูล · R² = 0.970 เป็นความสอดคล้องของเส้นฟิตกับข้อมูลที่ใช้ ไม่ใช่ความแม่นยำการพยากรณ์<br><span class="amber">นิยาม R(t):</span> โอกาสไม่มีงานแจ้งซ่อมเร่งด่วน CM Priority 1 ในช่วงเวลานั้น ไม่ใช่โอกาสไม่มีไฟดับ (รวมงานเร่งด่วน เช่น น้ำมันรั่ว T007)
+     </div>
     </div>
     <div class="a d3">
       <!-- RBD diagram -->
@@ -626,14 +579,10 @@ tr.hot td{background:rgba(194,65,12,.08)}
       </svg>
     </div>
   </div>
+<div class="foot"><span>β > 1 สะท้อนอัตราการเกิดงานซ่อมด่วนที่เพิ่มตามเวลาในแบบจำลอง · R² ใช้บอกความสอดคล้องกับข้อมูลที่นำมาฟิต ไม่ใช่ค่าความแม่นยำในการพยากรณ์</span><span></span></div>
 </section>
 
-<section class="slide" data-title="Weibull: β = 1.36 คืออะไร">
-<div class="kicker a">03 · Reliability — อธิบายแบบภาษาชาวบ้าน</div>
-<h2 class="a d1">β = <span class="amber">1.36</span> : เหมือนร่างกายที่ <span class="cyan">เริ่มแก่ตัวลง</span></h2>
-<div class="grid" style="grid-template-columns:1.3fr 1fr;gap:32px"><div class="grid" style="gap:16px"><div class="card a d2" style="padding:18px 22px"><b class="cyan" style="font-size:22px">ค่าเฉลี่ยอายุ ≠ ความเสี่ยงแต่ละช่วง</b><p style="font-size:20px;margin-top:6px">คนอายุเฉลี่ย 80 ปี แต่วัยรุ่นกับผู้สูงอายุเสี่ยงไม่เท่ากัน — Weibull ให้ “เส้นโค้ง” อัตราขัดข้องตลอดช่วงเวลา</p></div><div class="card a d3" style="padding:18px 22px"><b class="amber" style="font-size:22px">β = 1 → โอกาสพังคงที่</b><p style="font-size:20px;margin-top:6px">เหมือนทอยลูกเต๋า ไม่ขึ้นกับเวลา</p></div><div class="card a d4" style="padding:18px 22px"><b class="amber" style="font-size:22px">β > 1 → โอกาสพังเพิ่มตามเวลา</b><p style="font-size:20px;margin-top:6px">ช่วงเสื่อมสภาพ (wear-out): ยิ่งเดินเครื่องนานหลังซ่อมครั้งก่อน แนวโน้มเกิดงานซ่อมด่วนยิ่งเร่งตัว</p></div></div><div class="grid a d3" style="gap:16px"><div class="card glow"><div class="mid amber">1.36</div><div class="label">β จากงาน CM Priority 1 (47 ครั้ง)</div></div><div class="card"><div class="mid cyan">0.970</div><div class="label">R² ของเส้นไวบูลล์ — เข้ากับข้อมูลดีมาก</div></div><div class="card"><div class="mid">0.1801</div><div class="label">R<sub>sys</sub> 1 ปี (2 ใน 3 ต่อสถานี · ≈18%)</div></div></div></div>
-<div class="foot"><span>β ใช้ร่วมทั้งกลุ่ม · ตีความตามเวลาหลังซ่อมครั้งก่อน ไม่ใช่อายุสะสมของอุปกรณ์</span><span></span></div>
-</section>
+
 
 
 
@@ -669,13 +618,17 @@ tr.hot td{background:rgba(194,65,12,.08)}
       
     </div>
   </div>
+  <div class="card a d5" style="margin-top:10px;padding:10px 16px;display:grid;grid-template-columns:1fr 1.35fr;gap:14px;font-size:16px;line-height:1.4">
+   <div><b class="amber">ที่มาของน้ำหนัก</b><br>อ้างอิง Tamma et al. (2021): Faults 34.8% · Oil 21.6% · Paper 43.6% ไม่ได้ประมาณน้ำหนักใหม่จากข้อมูลจำลองชุดนี้</div>
+   <div><b class="cyan">ตัวอย่าง KO-TR.1</b><br>FF = E (0), OQF = A (4), PCF = C (2)<br>(0×0.348 + 4×0.216 + 2×0.436) ÷ 4 × 100 = <b>43.4</b></div>
+  </div>
 <div class="foot"><span>DGA = “เจาะเลือด” หม้อแปลง (ก๊าซในน้ำมัน) · ETL ดึง–ทำความสะอาด–โหลดข้อมูลหลายแหล่งเข้าฐานเดียวก่อนคำนวณ HI</span><span></span></div>
 </section>
 
 <section class="slide" data-title="HI เท่ากัน ความเสี่ยงไม่เท่ากัน">
 <div class="kicker a">03 · Health Index — อัตราการลดลง (ΔHI) <span class="simtag">ตัวอย่างสมมติ</span></div>
 <h2 class="a d1">HI วันนี้เท่ากัน (70) แต่ <span class="amber">ความชัน</span> บอกว่าเครื่องไหนคือ “ระเบิดเวลา”</h2>
-<div class="grid" style="grid-template-columns:1.2fr 1fr;gap:32px"><div class="a d2"><svg viewBox="0 0 640 340" width="100%"><g stroke="#e1e6ef"><line x1="60" y1="40" x2="60" y2="290"/><line x1="60" y1="290" x2="600" y2="290"/></g><polyline fill="none" stroke="#0a8fb0" stroke-width="4" points="100,212 320,232 540,245"/><polyline fill="none" stroke="#d97a00" stroke-width="4" points="320,100 540,245"/><g fill="#0a8fb0"><circle cx="100" cy="212" r="7"/><circle cx="320" cy="232" r="7"/><circle cx="540" cy="245" r="7"/></g><g fill="#d97a00"><circle cx="320" cy="100" r="7"/><circle cx="540" cy="245" r="7"/></g><g font-size="18" fill="#5c6782"><text x="80" y="318">2 ปีก่อน</text><text x="280" y="318">ปีที่แล้ว</text><text x="505" y="318">ปีนี้</text><text x="105" y="200">A: 75</text><text x="325" y="90">B: 90</text><text x="548" y="248">70 ทั้งคู่</text></g></svg><p class="mute" style="font-size:16px">A: 75→72→70 (≈ −2.5/ปี) · B: 90→70 ในปีเดียว (≈ −20/ปี)</p></div><div class="grid a d3" style="gap:16px"><div class="card " style="padding:18px 22px"><b class="cyan" style="font-size:22px">เครื่อง A: เสื่อมช้า</b><p style="font-size:20px;margin-top:6px">ไล่ลงทีละน้อย ยังติดตามตามรอบได้</p></div><div class="card " style="padding:18px 22px"><b class="amber" style="font-size:22px">เครื่อง B: ร่วงดิ่ง</b><p style="font-size:20px;margin-top:6px">ต้องตรวจถี่ขึ้นทันที</p></div><div class="card " style="padding:18px 22px"><b class="amber" style="font-size:22px">ในข้อมูลจำลองจริง</b><p style="font-size:20px;margin-top:6px">KO-TR.1: 78.2 → 43.4 (ΔHI 11.94/ปี) → ความเสี่ยงสูงมาก · ระบบใช้ความชันนี้กำหนดรอบเก็บน้ำมันถัดไป</p></div></div></div>
+<div class="grid" style="grid-template-columns:1.2fr 1fr;gap:32px"><div class="a d2"><svg viewBox="0 0 640 340" width="100%"><g stroke="#e1e6ef"><line x1="60" y1="40" x2="60" y2="290"/><line x1="60" y1="290" x2="600" y2="290"/></g><polyline fill="none" stroke="#0a8fb0" stroke-width="4" points="100,212 320,232 540,245"/><polyline fill="none" stroke="#d97a00" stroke-width="4" points="320,100 540,245"/><g fill="#0a8fb0"><circle cx="100" cy="212" r="7"/><circle cx="320" cy="232" r="7"/><circle cx="540" cy="245" r="7"/></g><g fill="#d97a00"><circle cx="320" cy="100" r="7"/><circle cx="540" cy="245" r="7"/></g><g font-size="18" fill="#5c6782"><text x="80" y="318">2 ปีก่อน</text><text x="280" y="318">ปีที่แล้ว</text><text x="505" y="318">ปีนี้</text><text x="105" y="200">A: 75</text><text x="325" y="90">B: 90</text><text x="548" y="248">70 ทั้งคู่</text></g></svg><p class="mute" style="font-size:16px">A: 75→72→70 (≈ −2.5/ปี) · B: 90→70 ในปีเดียว (≈ −20/ปี)</p></div><div class="grid a d3" style="gap:16px"><div class="card " style="padding:18px 22px"><b class="cyan" style="font-size:22px">เครื่อง A: เสื่อมช้า</b><p style="font-size:20px;margin-top:6px">ไล่ลงทีละน้อย ยังติดตามตามรอบได้</p></div><div class="card " style="padding:18px 22px"><b class="amber" style="font-size:22px">เครื่อง B: ร่วงดิ่ง</b><p style="font-size:20px;margin-top:6px">ต้องตรวจถี่ขึ้นทันที</p></div><div class="card " style="padding:18px 22px"><b class="amber" style="font-size:22px">ในข้อมูลจำลองจริง</b><p style="font-size:20px;margin-top:6px">KO-TR.1: 78.2 → 43.4 (ลดลง 11.94/ปี) → ความเสี่ยงสูงมาก · ระบบใช้ความชันนี้กำหนดรอบเก็บน้ำมันถัดไป</p></div></div></div>
 
 </section>
 
@@ -692,12 +645,12 @@ tr.hot td{background:rgba(194,65,12,.08)}
         <span class="card" style="padding:12px 20px;font-size:40px">D</span>
       </div>
       <ul class="dots a d3" style="margin-top:26px">
-        <li style="font-size:21px"><b>S</b> ความรุนแรง — ผลต่อการจ่ายไฟ / ความเสียหายถาวร</li>
-        <li style="font-size:21px"><b class="amber">O</b> โอกาสเกิด — <span class="hl">กำหนดจากระดับผลทดสอบน้ำมันล่าสุด</span> แทนความถี่ในอดีต → อัปเดตทุกครั้งที่มีผลแล็บใหม่</li>
-        <li style="font-size:21px"><b>D</b> การตรวจพบ — ผลทดสอบบ่งชี้ตรง / ทางอ้อม / ไม่มี</li>
+        <li style="font-size:21px"><b>S</b> ความรุนแรง</li>
+        <li style="font-size:21px"><b class="amber">O</b> คะแนนตัวแทนเชิงคุณภาพ — FM-01–05 ใช้เกรดผลน้ำมัน A–E แปลงเป็น O=1–5; FM-06–10 ใช้ CMMS ร่วมการประเมินวิศวกร</li>
+        <li style="font-size:21px"><b>D</b> การตรวจพบ</li>
       </ul>
       <p class="a d4" style="font-size:20px;margin-top:16px">10 รูปแบบความล้มเหลว × 6 เครื่อง = <b class="amber num">60</b> รายการ · เกณฑ์ RPN: ต่ำ &lt;18 · ปานกลาง 18–39 · สูง ≥40</p>
-      <p class="a d4 mute" style="font-size:18px;margin-top:10px">⚑ O จากเกรดผลทดสอบ = การประมาณเชิงคุณภาพ ไม่ใช่ความน่าจะเป็นทางสถิติ · เกณฑ์ 18/40 เป็น<b>เกณฑ์เบื้องต้น</b>ที่ผู้จัดทำกำหนด — RPN ไม่ใช่เกณฑ์เดียวของ RCM งานทุกรายการต้องให้วิศวกรยืนยัน</p>
+      <p class="a d4 mute" style="font-size:17px;margin-top:10px">⚑ กลุ่ม FM-01–05: A=1, B=2, C=3, D=4, E=5 (อัปเดตตามผลแล็บ); กลุ่ม FM-06–10: ใช้ประวัติรหัส CMMS + วิศวกร เช่น FM-08 O=4, FM-09 O=3 · O ไม่ใช่ความน่าจะเป็นทางสถิติ · เกณฑ์ 18/40 เป็นเกณฑ์โครงงาน ไม่ใช่มาตรฐานสากล · S=5 ห้าม BM และวิศวกรยืนยันทุกงาน</p>
     </div>
     <div class="a d3">
       <svg viewBox="0 0 620 470" width="100%" font-family="IBM Plex Sans Thai, sans-serif" font-size="20">
@@ -731,6 +684,12 @@ tr.hot td{background:rgba(194,65,12,.08)}
 <section class="slide" data-title="กระบวนการพัฒนา 10 รอบ" data-refs="4,14,37">
   <div class="kicker a">03 · กระบวนการพัฒนาและการแก้ไขปัญหา</div>
   <h2 class="a d1">วิธีการไม่ได้มาในครั้งเดียว — <span class="amber">ปรับ 10 รอบ</span> ใน 2.5 เดือน</h2>
+  <div class="grid a d1" style="grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:14px">
+    <div class="card" style="padding:10px 14px;border-top:3px solid var(--amber)"><b style="font-size:15.5px;color:var(--amber)">จุดเปลี่ยน 1 · เกณฑ์ HI</b><div style="font-size:15px;margin-top:2px">เลือก Tamma et al. เพื่อจับความเร็วการเสื่อม (ΔHI)</div></div>
+    <div class="card" style="padding:10px 14px;border-top:3px solid var(--cyan)"><b style="font-size:15.5px;color:var(--cyan)">จุดเปลี่ยน 2 · เชื่อม FMEA</b><div style="font-size:15px;margin-top:2px">ใช้ผลทดสอบน้ำมันกำหนดคะแนน O และใช้เกณฑ์ SD-OPR-06-02</div></div>
+    <div class="card" style="padding:10px 14px;border-top:3px solid #d63a2f"><b style="font-size:15.5px;color:#d63a2f">จุดเปลี่ยน 3 · นิยามขัดข้อง</b><div style="font-size:15px;margin-top:2px">คัดเฉพาะ CM Priority 1 และเปลี่ยนเป็นไวบูลล์ (β = 1.36)</div></div>
+    <div class="card" style="padding:10px 14px;border-top:3px solid #1a9356"><b style="font-size:15.5px;color:#1a9356">จุดเปลี่ยน 4 · Human-in-Loop</b><div style="font-size:15px;margin-top:2px">ระบบเสนอ + แจ้งเตือนทบทวน แต่ให้วิศวกรยืนยันงาน</div></div>
+  </div>
   <div class="a d2" style="position:relative;margin:10px 0 26px">
     <div style="position:absolute;left:0;right:0;top:21px;height:2px;background:var(--line)"></div>
     <div id="tlFill" style="position:absolute;left:0;top:21px;height:2px;background:linear-gradient(90deg,var(--amber),var(--cyan));width:0;transition:width .5s"></div>
@@ -842,7 +801,7 @@ tr.hot td{background:rgba(194,65,12,.08)}
       <table id="prio">
         <tr><th>#</th><th>หม้อแปลง</th><th>ความเสี่ยง</th><th class="n">IC</th><th class="n">ΔHI</th><th>โหมดเร่งด่วน (RPN)</th></tr>
       </table>
-      <div class="card glow" style="margin-top:18px;padding:16px 20px"><p style="font-size:19px">เรียงความเสี่ยงก่อนเพื่อป้องกันความเสียหายเร่งด่วน (KO-TR.1 เสี่ยงสูงมากจึงมาก่อน PR-TR.1 ที่ IC 20.3%) แล้วใช้ IC ตัดสินรอง<br><span class="mute" style="font-size:16px">ข้อจำกัด: ยังไม่ได้รวมมูลค่าความเสียหายจากไฟดับ (Outage Cost) และช่วงเวลาดับไฟ</span></p></div>
+      <div class="card glow" style="margin-top:18px;padding:16px 20px"><p style="font-size:19px"><b>กฎการจัดลำดับ:</b> 1) จัดระดับด้วยเมทริกซ์ HI × ΔHI 2) เปรียบเทียบ IC ภายในกลุ่มความเสี่ยงเดียวกัน 3) ให้วิศวกรยืนยันลำดับและแผนดำเนินงาน<br><br>KO-TR.1 จึงมาก่อน PR-TR.1 แม้ PR-TR.1 มี IC 20.3% เพราะ KO-TR.1 อยู่ในกลุ่มความเสี่ยงสูงมาก<br><span class="mute" style="font-size:16px">ข้อจำกัด: ยังไม่ได้รวมมูลค่าความเสียหายจากไฟดับ (Outage Cost) และช่วงเวลาดับไฟ</span></p></div>
     </div>
   </div>
 </section>
@@ -872,7 +831,7 @@ tr.hot td{background:rgba(194,65,12,.08)}
         <div class="card" style="padding:16px 8px"><div class="mid num" style="font-size:40px;color:var(--cyan)">12</div><div class="label" style="margin-top:6px;font-size:17px">PM</div></div>
         <div class="card" style="padding:16px 8px"><div class="mid num" style="font-size:40px;color:#1a9356">33</div><div class="label" style="margin-top:6px;font-size:17px">ใช้จนเสีย (BM)</div></div>
       </div>
-      <p class="mute" style="font-size:18px;margin-top:14px">BM 33 รายการผ่านเงื่อนไขความปลอดภัย (S &lt; 5) และตรวจพบอาการได้ง่าย จึงคุ้มค่ากว่าการถอดเปลี่ยนตามรอบ</p>
+      <p class="mute" style="font-size:18px;margin-top:14px">BM 33 รายการผ่านเงื่อนไขที่โครงงานกำหนด (S &lt; 5 และ RPN &lt; 18) จัดเป็นทางเลือกสำหรับรายการความเสี่ยงต่ำเท่านั้น ไม่ได้ยืนยันว่าประหยัดต้นทุนจริง และต้องให้วิศวกรอนุมัติก่อนใช้</p>
     </div>
   </div>
 </section>
@@ -880,7 +839,7 @@ tr.hot td{background:rgba(194,65,12,.08)}
 <!-- 13 PM PLAN -->
 <section class="slide" data-title="ผล: แผน PM เดิม vs ใหม่" data-refs="8,15,19">
   <div class="kicker a">04 · ผลการศึกษา — KPI แผนงานบำรุงรักษา (PM Plan Review) <span class="simtag">ข้อมูลจำลอง</span></div>
-  <h2 class="a d1">KPI แผนงาน: <span class="amber">เพิ่มความถี่จุดเสี่ยงสูง</span> และ <span class="cyan">ลดงานเกินจำเป็น −55.4%</span></h2>
+  <h2 class="a d1">KPI แผนงาน: <span class="amber">เพิ่มความถี่จุดเสี่ยงสูง</span> และ <span class="cyan">ลดจำนวนครั้งเชิงทฤษฎี −55.4%</span></h2>
   <div class="grid" style="grid-template-columns:.92fr 1.08fr;gap:44px;align-items:center">
     <div class="a d2">
       <div style="display:flex;align-items:flex-end;gap:54px;height:350px;padding:0 24px;border-bottom:1px solid var(--line)">
@@ -892,43 +851,26 @@ tr.hot td{background:rgba(194,65,12,.08)}
     <div class="a d3">
       <div class="card" style="padding:18px 22px;border-left:5px solid #d63a2f;margin-bottom:14px">
         <div style="font:700 17px 'Space Grotesk',sans-serif;color:#d63a2f;letter-spacing:.06em">▲ ส่วนที่เพิ่มขึ้น (เข้มข้นขึ้นในจุดเสี่ยงสูง)</div>
-        <p style="font-size:19.5px;margin-top:4px"><b>7 รายการความเสี่ยงสูง (CBM+PM):</b> เพิ่มความถี่ติดตาม DGA + 2-FAL จากทุก 12 เดือน → <b class="amber">ทุก 6 เดือน (+100%)</b> และ <b>KO-TR.1</b> เก็บตัวอย่าง DGA เร่งด่วน <b class="amber">ทุก 2 สัปดาห์</b></p>
+        <p style="font-size:19.5px;margin-top:4px"><b>7 รายการเสี่ยงสูง:</b> DGA + 2-FAL ทุก 12 → <b class="amber">6 เดือน</b> · <b>KO-TR.1</b> ทุก <b class="amber">2 สัปดาห์</b></p>
       </div>
       <div class="card" style="padding:18px 22px;border-left:5px solid #1a9356;margin-bottom:14px">
         <div style="font:700 17px 'Space Grotesk',sans-serif;color:#1a9356;letter-spacing:.06em">▼ ส่วนที่ลดลงและปรับรูปแบบ (54 รายการ)</div>
         <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:10px;margin-top:8px">
           <div><b class="num" style="font-size:28px;color:#7a4fe0">15</b> <span style="font-size:17px">รายการ</span><div class="mute" style="font-size:16px">PM → PdM/CBM (ฉนวน 9 · บูชชิ่ง 6)</div></div>
-          <div><b class="num" style="font-size:28px;color:#1a9356">6</b> <span style="font-size:17px">รายการ</span><div class="mute" style="font-size:16px">ยืดรอบ PM ห่างขึ้น (เช่น พัดลม 1→8 ปี)</div></div>
+          <div><b class="num" style="font-size:28px;color:#1a9356">6</b> <span style="font-size:17px">รายการ</span><div class="mute" style="font-size:16px">ยืดรอบ PM</div></div>
           <div><b class="num" style="font-size:28px;color:var(--amber)">33</b> <span style="font-size:17px">รายการ</span><div class="mute" style="font-size:16px">ยกเลิกรอบเวลา → BM (เสี่ยงต่ำ S&lt;5)</div></div>
         </div>
       </div>
-      <p style="font-size:16.5px" class="mute">⚑ คงเดิม 6 รายการ · ตัวเลข 26.75 ครั้ง/ปี เป็นค่าเชิงทฤษฎีตามรูปแบบความล้มเหลว (ภาระงานหน้างานจริงขึ้นกับตารางดับไฟและกำลังคน)</p>
+      <p style="font-size:16px" class="mute">⚑ คงเดิม 6 รายการ · 26.75 เป็นค่าเชิงทฤษฎี · (60 − 26.75) ÷ 60 × 100 = 55.4%</p>
     </div>
   </div>
-<div class="foot"><span>ระวังตีความ: ความถี่ ≠ ภาระงาน ≠ ต้นทุน — “จ่ายตรงจุดมากขึ้น” ไม่ใช่ “จ่ายน้อยลง”</span><span></span></div>
+<div class="foot"><span>ตัวเลข 7 รายการคือมิติการเพิ่มความถี่ติดตาม ส่วน 54 รายการคือมิติการปรับประเภท/รอบงาน (ไม่นำมาบวกซ้ำ) · ความถี่ ≠ ภาระงาน ≠ ต้นทุน — ยังสรุปว่าต้นทุนลดลงไม่ได้</span><span></span></div>
 </section>
 
 
 
 <!-- 4.9 METHOD IMPROVEMENT -->
-<section class="slide" data-title="ผลของการปรับปรุงวิธีการ" data-refs="16">
-  <div class="kicker a">04 · ผลของการปรับปรุงวิธีการ (4.9) <span class="simtag">ข้อมูลจำลอง</span></div>
-  <h2 class="a d1">นิยาม “การขัดข้อง” เปลี่ยน R<sub>sys</sub> ได้ตั้งแต่ <span class="amber">0.0048 ถึง 0.1949</span></h2>
-  <div class="a d2" id="m49Tabs" style="display:flex;gap:10px;margin-bottom:22px;flex-wrap:wrap"></div>
-  <div class="grid" style="grid-template-columns:1.2fr .8fr;gap:44px">
-    <div class="a d3">
-      <h3 style="font-size:20px;color:var(--mute);font-weight:500">R(1 ปี) รายเครื่อง</h3>
-      <div id="m49Bars"></div>
-    </div>
-    <div class="a d4">
-      <div class="card glow" style="padding:22px 26px"><div class="mute" style="font-size:17px">R<sub>sys</sub>(1 ปี)</div><div class="big num" id="m49Sys" style="font-size:72px">0.1801</div>
-        <div class="label" id="m49SS"></div></div>
-      <div class="card" style="padding:18px 22px;margin-top:14px"><div class="mute" style="font-size:17px">IC สูงสุด · ช่วงของค่า IC</div><div class="num" id="m49IC" style="font-size:26px;font-weight:600;margin-top:6px"></div></div>
-      <p id="m49Note" style="font-size:18px;margin-top:14px"></p>
-      <p style="font-size:16px;margin-top:8px" class="mute">CM Priority 1 = ตัวแทนเหตุขัดข้อง ไม่ได้แปลว่าหยุดจ่ายไฟทุกครั้ง · ขอบเขต R: หม้อแปลง 6 เครื่องรวมอุปกรณ์ประกอบ ไม่รวมสายส่ง บัส ฟีดเดอร์</p>
-    </div>
-  </div>
-</section>
+
 <!-- 14 WEB APP -->
 <section class="slide" data-title="เว็บแอปพลิเคชัน RCM Transformer" data-refs="31,32,34">
   <div class="kicker a">04 · ผลการพัฒนา — Web Application <span class="simtag">ข้อมูลจำลอง</span></div>
@@ -966,35 +908,25 @@ tr.hot td{background:rgba(194,65,12,.08)}
 <section class="slide" data-title="ผลการตรวจสอบและประเมิน">
   <div class="kicker a">04 · สรุปตัวชี้วัด (KPI) &amp; การตรวจสอบความถูกต้อง <span class="simtag">ข้อมูลจำลอง</span></div>
   <h2 class="a d1" style="margin-bottom:14px">สรุปผล KPI ด้าน<span class="amber">สภาพ (HI)</span> · <span class="cyan">แผนงาน</span> · <span style="color:#1a9356">เวลาทบทวน</span></h2>
-  <div class="a d1" style="display:flex;gap:14px;margin-bottom:18px"><span class="crit">✓ <b>เกณฑ์ข้อ 1</b> คำนวณตรง Excel 132/132 ค่า (100%) — ผ่าน</span><span class="crit">✓ <b>เกณฑ์ข้อ 2</b> ระดับสภาพตรงกับวิศวกร ≥ 80% — ผ่าน (94.4%)</span></div>
+  <div class="a d1" style="display:flex;gap:14px;margin-bottom:18px"><span class="crit">✓ <b>Verification</b> ผลคำนวณตรงกับ Excel 132/132 ค่า — ผ่าน</span><span class="crit">✓ <b>Engineering agreement</b> ระดับสภาพตรงกัน 17/18 รายการ = 94.4% (วิศวกร 3 ท่าน × หม้อแปลงจำลอง 6 เครื่อง)</span></div>
   <div class="grid" style="grid-template-columns:repeat(4,1fr);gap:18px">
-    <div class="card glow a d2" style="padding:22px 24px"><div class="mute" style="font-size:16px;font-weight:600">KPI 1 · ดัชนีสุขภาพ (HI)</div><div class="big amber" style="font-size:58px;margin-top:4px">+<span class="count" data-to="27.1" data-dec="1">0</span></div><div class="label" style="font-size:17.5px">คะแนนในกรณีจำลอง <b>KO-TR.3</b> หลังกรองน้ำมัน (<b style="color:var(--ink)">51.1 → 78.2</b> หรือ <b class="amber">+53.0%</b> · ระดับ C → G)</div></div>
-    <div class="card a d3" style="padding:22px 24px"><div class="mute" style="font-size:16px;font-weight:600">KPI 2 · ความถี่แผนบำรุงรักษา</div><div class="big cyan" style="font-size:58px;margin-top:4px">−<span class="count" data-to="55.4" data-dec="1">0</span>%</div><div class="label" style="font-size:17.5px">ลดงานเชิงทฤษฎี <b style="color:var(--ink)">60 → 26.75</b> ครั้ง/ปี (แต่<b>เพิ่ม</b>ความถี่จุดเสี่ยงสูงเป็นทุก 6 เดือน / 2 สัปดาห์)</div></div>
-    <div class="card a d4" style="padding:22px 24px"><div class="mute" style="font-size:16px;font-weight:600">KPI 3 · เวลาทบทวนแผน PM</div><div class="big" style="font-size:58px;color:#1a9356;margin-top:4px">−<span class="count" data-to="79.2" data-dec="1">0</span>%</div><div class="label" style="font-size:17.5px">ลดเวลาต่อเครื่อง <b style="color:var(--ink)">201.8 → 42.0</b> นาที (จากการทดสอบกับผู้ใช้จำลอง 5 ราย)</div></div>
-    <div class="card a d5" style="padding:22px 24px"><div class="mute" style="font-size:16px;font-weight:600">KPI 4 · ความแม่นยำ &amp; ความพึงพอใจ</div><div class="big" style="font-size:58px;margin-top:4px"><span class="count" data-to="94.4" data-dec="1">0</span>%</div><div class="label" style="font-size:17.5px">ตรงความเห็นวิศวกร (3 ราย) · ความพึงพอใจ <b style="color:var(--ink)">4.47 / 5.00</b> (ผู้ทดลองจำลอง 8 ราย)</div></div>
+    <div class="card glow a d2" style="padding:22px 24px"><div class="mute" style="font-size:16px;font-weight:600">KPI 1 · ดัชนีสุขภาพ (HI)</div><div class="big amber" style="font-size:58px;margin-top:4px">+<span class="count" data-to="27.1" data-dec="1">0</span></div><div class="label" style="font-size:17.5px">KO-TR.3 หลังกรองน้ำมัน (จำลอง) <b>51.1 → 78.2</b> · C → G</div></div>
+    <div class="card a d3" style="padding:22px 24px"><div class="mute" style="font-size:16px;font-weight:600">KPI 2 · ความถี่แผนบำรุงรักษา</div><div class="big cyan" style="font-size:58px;margin-top:4px">−<span class="count" data-to="55.4" data-dec="1">0</span>%</div><div class="label" style="font-size:17.5px"><b>60 → 26.75</b> ครั้ง/ปี · แต่<b>เพิ่ม</b>ความถี่จุดเสี่ยงสูง</div></div>
+    <div class="card a d4" style="padding:22px 24px"><div class="mute" style="font-size:16px;font-weight:600">KPI 3 · เวลาทบทวนแผน PM</div><div class="big" style="font-size:58px;color:#1a9356;margin-top:4px">−<span class="count" data-to="79.2" data-dec="1">0</span>%</div><div class="label" style="font-size:17.5px"><b>201.8 → 42.0</b> นาที/เครื่อง (ผู้ทดลอง 5 ราย)</div></div>
+    <div class="card a d5" style="padding:22px 24px"><div class="mute" style="font-size:16px;font-weight:600">KPI 4 · ความสอดคล้องกับวิศวกร &amp; ความพึงพอใจ</div><div class="big" style="font-size:58px;margin-top:4px"><span class="count" data-to="94.4" data-dec="1">0</span>%</div><div class="label" style="font-size:17.5px">เห็นตรงกัน 17/18 รายการ · พึงพอใจ <b>4.47/5</b> (8 ราย)</div></div>
   </div>
+  <div class="card a d5" style="padding:12px 18px;margin-top:12px;font-size:16px;line-height:1.4"><b class="cyan">รายละเอียด Engineering Agreement</b><br>ระดับสภาพ: เห็นตรงกัน 17/18 รายการ (94.4%) · ไม่ตรงกัน 1 รายการ: PR-TR.3 โดย E3 เสนอ “เฝ้าระวัง” แทน “ดี” เนื่องจากข้อมูล HI ย้อนหลังไม่ครบ 3 ปี · เมื่อรวมสภาพ + ลำดับ + งาน: 49/54 รายการ (90.7%)</div>
   <div class="grid a d6" style="grid-template-columns:1fr 1.25fr;gap:22px;margin-top:20px">
     <div class="card" style="padding:18px 22px">
       <div class="mute" style="font-size:16px">ผลลัพธ์ RPN หลังสภาพดีขึ้น (กรณีจำลอง KO-TR.3)</div>
-      <p style="font-size:18.5px;margin-top:4px">ระบบอัปเดต RPN อัตโนมัติ: <b>FM-04</b> ลดจาก <b class="amber">30 → 6</b> และ <b>FM-01</b> ลดจาก <b class="amber">60 → 45</b> พร้อมแจ้งเตือนให้ทบทวนแผนทันที</p>
+      <p style="font-size:18.5px;margin-top:4px">RPN อัปเดตอัตโนมัติ: <b>FM-04</b> <b class="amber">30 → 6</b> · <b>FM-01</b> <b class="amber">60 → 45</b></p>
     </div>
-    <div class="card" style="padding:18px 22px"><p style="font-size:17.5px"><b class="amber">ข้อชี้แจงเรื่องค่า HI:</b> ตัวเลข +27.1 คะแนนเป็น<b>สถานการณ์จำลองหลังบำรุงรักษา</b>เพื่อทดสอบว่าระบบตรวจจับการเปลี่ยนแปลงสภาพได้ ส่วนผลลดความเสี่ยงและแนวโน้ม ΔHI ของทั้ง 6 เครื่องในระยะยาว ต้องติดตามหลังนำแผนใหม่ไปปฏิบัติจริง</p></div>
+    <div class="card" style="padding:18px 22px">
+  <div class="mute" style="font-size:16px">ผลประเมินความพึงพอใจรายด้าน (ผู้ทดลองใช้ 8 ราย · เฉลี่ย 4.47 / 5.00)</div>
+  <p style="font-size:18px;margin-top:4px">ความถูกต้องเชิงวิศวกรรม <b style="color:#1a9356">4.63</b> · ความเหมาะสมนำไปใช้จริง <b class="cyan">4.50</b> · ความง่ายในการใช้งาน <b class="amber">4.29</b></p>
+</div>
   </div>
-</section>
-
-<!-- BENEFITS -->
-<section class="slide" data-title="ประโยชน์ที่ได้รับ & SDGs" data-refs="38,50,51">
-  <div class="kicker a">05 · ประโยชน์ที่ได้รับ</div>
-  <h2 class="a d1">แยก <span class="amber">สิ่งที่เกิดขึ้นแล้ว</span> ออกจาก <span class="cyan">สิ่งที่คาดว่าจะได้รับเมื่อใช้งานจริง</span></h2>
-  <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:22px">
-    <div class="card a d2"><div style="font-size:38px">💻</div><h3 style="margin-top:10px">เกิดขึ้นแล้ว · เครื่องมือ &amp; เกณฑ์</h3><p style="font-size:20px">ได้เว็บแอป <b>RCM CORE</b> ใช้งานผ่านเบราว์เซอร์ได้ทันที พร้อมกรอบเกณฑ์เชื่อมผลแล็บกับ FMEA และตรวจสอบย้อนกลับได้ทุกขั้น</p></div>
-    <div class="card a d3"><div style="font-size:38px">🎯</div><h3 style="margin-top:10px">คาดว่าจะได้รับ · จัดลำดับ</h3><p style="font-size:20px">เมื่อนำขึ้นใช้งานจริง คาดว่าจะช่วยลดเวลาทบทวนแผน PM และจัดสรรทรัพยากรไปยังหม้อแปลงเสี่ยงสูงได้ตรงจุดก่อนเกิดเหตุขัดข้อง</p></div>
-    <div class="card a d4"><div style="font-size:38px">🛠️</div><h3 style="margin-top:10px">คาดว่าจะได้รับ · ลดงานเกินจำเป็น</h3><p style="font-size:20px">ปรับประเภทและความถี่งานตามความเสี่ยง (ในข้อมูลจำลอง 60 → 26.75 ครั้ง/ปี) โดยผลลดภาระงานและต้นทุนจริงต้องติดตามหลังใช้งาน</p></div>
-  </div>
-  <div class="grid a d5" style="grid-template-columns:1fr 1fr;gap:22px;margin-top:26px">
-    <div class="card" style="display:flex;gap:22px;align-items:center"><div class="sdg" style="background:#f36d25">9</div><div><h3 style="font-size:21px">SDG 9 · โครงสร้างพื้นฐานที่ยืดหยุ่น</h3><p style="font-size:19px">รู้ก่อนว่าหม้อแปลงเครื่องใดเสี่ยงและกระทบระบบจ่ายไฟมากที่สุด</p></div></div>
-    <div class="card" style="display:flex;gap:22px;align-items:center"><div class="sdg" style="background:#bf8b2e">12</div><div><h3 style="font-size:21px">SDG 12 · ใช้ทรัพยากรอย่างมีประสิทธิภาพ</h3><p style="font-size:19px">ทำงานตามสภาพ ลดการเปลี่ยนชิ้นส่วนหรือน้ำมันก่อนเวลาอันควร</p></div></div>
-  </div>
+ <div class="foot"><span>132/132 คือการตรวจการคำนวณกับ Excel · 94.4% = 17/18 คู่ประเมินระดับสภาพ (6 เครื่อง × วิศวกร 3 ท่าน); หากรวมสภาพ+ลำดับ+งาน: 49/54 = 90.7% · ไม่ใช่ความแม่นยำการพยากรณ์</span><span></span></div>
 </section>
 
 <!-- PROBLEMS & LESSONS -->
@@ -1023,12 +955,30 @@ tr.hot td{background:rgba(194,65,12,.08)}
   <h2 class="a d1">สิ่งที่ได้ และก้าวต่อไป</h2>
   <div class="grid" style="grid-template-columns:1fr 1fr 1fr;gap:24px">
     <div class="card a d2"><h3 class="amber" style="font-size:24px">✓ สรุปผล</h3>
-      <ul class="dots"><li style="font-size:19px"><b>พัฒนาระบบ:</b> DSS ที่รวมสภาพ · แนวโน้ม · ความสำคัญต่อระบบ ให้วิศวกรยืนยัน</li><li style="font-size:19px"><b>ทดสอบระบบ:</b> คำนวณตรง Excel ทุกค่า · แจ้ง “ควรทบทวน” ได้ถูกต้อง</li><li style="font-size:19px"><b>ข้อมูลจำลอง:</b> เลือกประเภทและความถี่ตามความเสี่ยง 60 → 26.75 ครั้ง/ปี</li><li style="font-size:19px;color:#d63a2f">ยังสรุปไม่ได้ว่าแผนใหม่ลดความเสี่ยงจริง — ยังไม่ได้นำไปปฏิบัติ</li></ul></div>
+      <ul class="dots">
+        <li style="font-size:19.5px"><b>ได้เว็บแอป RCM CORE:</b> รวมผล HI · ΔHI · IC และ RPN ให้วิศวกรยืนยัน</li>
+        <li style="font-size:19.5px"><b>ตรวจสอบการคำนวณ:</b> ผลตรงกับ Excel 132/132 ค่า และระบบแจ้งเตือนเมื่อผลใหม่ทำให้ RPN เปลี่ยนตามเงื่อนไขที่กำหนด</li>
+        <li style="font-size:19.5px"><b>ปรับแผนตามความเสี่ยง:</b> ลดรอบเชิงทฤษฎี −55.4% และลดเวลาทบทวน −79.2%</li>
+        <li style="font-size:19.5px;color:#d63a2f"><b>ข้อสังเกต:</b> ผลลดความเสี่ยงจริงต้องติดตามหลังนำแผนไปปฏิบัติ</li>
+      </ul>
+    </div>
     <div class="card a d3"><h3 class="cyan" style="font-size:24px">⚑ ข้อจำกัด</h3>
-      <ul class="dots"><li style="font-size:21px">ผลทั้งหมดจากข้อมูลจำลอง</li><li style="font-size:21px">β ค่าเดียวทั้งกลุ่ม · นับ CM P1 เป็นตัวแทน → R(t) สะท้อนโอกาสไม่มีงานซ่อมด่วน (ต่ำกว่าโอกาสไม่เสียถาวร)</li><li style="font-size:21px">ข้อมูลเก็บในเบราว์เซอร์ · บทบาทผู้ใช้แค่ซ่อน/แสดงปุ่ม ไม่ใช่ระบบควบคุมสิทธิ์</li><li style="font-size:21px">HI ประเมินเฉพาะระบบฉนวน · ติดตามสภาพได้ 5 รูปแบบ</li></ul></div>
+      <ul class="dots">
+        <li style="font-size:19.5px"><b>ชุดข้อมูล:</b> ใช้ข้อมูลจำลองและนับ CM P1 เป็นตัวแทนการขัดข้อง</li>
+        <li style="font-size:19.5px"><b>แบบจำลอง:</b> ใช้ค่า β ร่วมทั้งกลุ่ม (R(t) สะท้อนโอกาสไม่มีงานซ่อมด่วน)</li>
+        <li style="font-size:19.5px"><b>ขอบเขตอุปกรณ์:</b> HI ประเมินเฉพาะระบบฉนวน (ติดตามได้ 5 จาก 10 โหมด)</li>
+        <li style="font-size:19.5px"><b>สถาปัตยกรรมเว็บ:</b> เก็บข้อมูลในเบราว์เซอร์ ยังไม่มีระบบสิทธิ์ผู้ใช้จริง</li>
+      </ul>
+    </div>
     <div class="card a d4"><h3 style="font-size:24px;color:#7a4fe0">→ ข้อเสนอแนะ</h3>
-      <ul class="dots"><li style="font-size:19.5px"><b>ระยะเร่งด่วน:</b> บันทึกสถานะดับไฟใน SR และยืนยันเกณฑ์ RPN/รอบสุ่มตัวอย่างกับวิศวกร</li><li style="font-size:19.5px"><b>ระยะกลาง:</b> ขยายเกณฑ์สภาพครอบคลุม OLTC/บูชชิ่ง/พัดลม และเพิ่มมิติต้นทุน/ชั่วโมงแรงงาน</li><li style="font-size:19.5px"><b>ระยะยาว:</b> ฐานข้อมูลกลาง+สิทธิ์ผู้ใช้ เชื่อม CMMS/Online DGA และใช้ Crow-AMSAA</li></ul></div>
+      <ul class="dots">
+        <li style="font-size:19.5px"><b>ระยะเร่งด่วน:</b> เพิ่มช่องระบุสถานะดับไฟใน SR และยืนยันเกณฑ์ RPN ร่วมกับวิศวกร</li>
+        <li style="font-size:19.5px"><b>ระยะกลาง:</b> ขยายเกณฑ์ HI ครอบคลุม OLTC/บูชชิ่ง/พัดลม และเพิ่มมิติต้นทุน-แรงงาน</li>
+        <li style="font-size:19.5px"><b>ระยะยาว:</b> พัฒนาฐานข้อมูลกลาง เชื่อม CMMS/Online DGA และใช้ Crow-AMSAA</li>
+      </ul>
+    </div>
   </div>
+<div class="foot"><span>สอดคล้อง SDG 9 (โครงสร้างพื้นฐานยืดหยุ่น) และ SDG 12 (ลดความสูญเปล่า)</span><span></span></div>
 </section>
 
 <!-- 17 THANKS -->
@@ -1313,7 +1263,7 @@ addEventListener('keydown',e=>{const k=e.key.toLowerCase();
  host.addEventListener('click',e=>{const r=host.getBoundingClientRect();burst((e.clientX-r.left)/r.width*1600,(e.clientY-r.top)/r.height*900,60)});})();
 
 /* ===== speaker notes ===== */
-const NOTES={"เหตุผลที่เลือกพื้นที่และหม้อแปลง": "ก่อนเข้าสู่ข้อจำกัด ดิฉันขออธิบายจุดเริ่มต้นของโครงงานค่ะ เหตุผลที่เลือกสถานีย่อยคอต่อและแพรกษาเป็นพื้นที่นำร่อง เพราะทั้งสองสถานีจ่ายไฟให้นิคมอุตสาหกรรมบางปูซึ่งมีโหลดโรงงานหนาแน่น โหลดสูงสุดอยู่ที่ 95 และ 90 MVA หากไฟดับเพียงครั้งเดียวจะกระทบการผลิตโดยตรง และทั้งสองสถานีมีข้อมูลประวัติ Service Request ตั้งแต่ปี 2560 และผลน้ำมัน 3 ปีพร้อมต่อยอดไปยังสถานีอื่นค่ะ\nส่วนเหตุผลที่เลือกหม้อแปลงไฟฟ้ากำลัง 115/24 kV ขนาด 60 MVA เพราะเป็นอุปกรณ์หลักที่วิกฤตที่สุดในสถานี ราคาสูง จัดหาทดแทนนาน และสามารถใช้ผลวิเคราะห์ก๊าซในน้ำมันติดตามความเสื่อมล่วงหน้าได้ค่ะ\n[รายละเอียดที่ตัดจากสไลด์] ความเสียหายทางเศรษฐกิจสูงหากไฟดับครั้งเดียว ผู้ใช้ไฟรายใหญ่ต้องเดินเครื่องต่อเนื่อง ทั้งสองสถานีมีข้อมูลพร้อมต่อยอดไปสถานีอื่นของ กฟน. และหม้อแปลงต้องสั่งผลิต ขนส่ง ติดตั้งทดแทน ใช้เวลานาน", "ปก": "สวัสดีค่ะ ดิฉันนางสาวปาณิสรา ประเสริฐวานิช นักศึกษาสาขาวิศวกรรมอุตสาหการและการจัดการ วันนี้จะนำเสนอโครงงานสหกิจศึกษาเรื่อง การพัฒนาเว็บแอปพลิเคชันเพื่อสนับสนุนการตัดสินใจบำรุงรักษาหม้อแปลงไฟฟ้ากำลังตามแนวคิด RCM สำหรับสถานีย่อยในเขตนิคมอุตสาหกรรมบางปู ของการไฟฟ้านครหลวง โดยมีผู้ช่วยศาสตราจารย์ ดร.สุพัฒตรา ศรีญาณลักษณ์ เป็นอาจารย์ที่ปรึกษาค่ะ", "ความเป็นมาของปัญหา": "สถานีย่อยคอต่อและแพรกษาจ่ายไฟให้นิคมอุตสาหกรรมบางปู หม้อแปลงไฟฟ้ากำลังจึงเป็นอุปกรณ์วิกฤต ถ้าหยุดทำงานนอกแผนจะกระทบการผลิตโดยตรง และใช้เวลาจัดหาทดแทนนาน\nระหว่างฝึกงาน ดิฉันพบข้อจำกัด 4 เรื่อง ข้อแรก แผน PM ใช้รอบเวลาเดียวกันทุกเครื่อง ไม่ว่าผลทดสอบน้ำมันจะดีหรือแย่ ข้อสอง รายงาน Service Request บอกระดับ Priority แต่ไม่ได้บอกว่างานไหนทำให้หยุดจ่ายไฟ ข้อสาม ผล DGA เพิ่งเก็บต่อเนื่องตั้งแต่ปี 2567 แนวโน้มจึงมีแค่ 3 ปี และข้อสี่ ยังไม่มีเครื่องมือที่รวมผลทดสอบ ประวัติงาน และความสำคัญต่อระบบไว้ที่เดียว\nผลคือบางจุดบำรุงรักษามากเกินจำเป็น ขณะที่บางจุดที่วิกฤตกลับถูกมองข้ามค่ะ", "วัตถุประสงค์และขอบเขต": "โครงงานนี้มีวัตถุประสงค์ 2 ข้อ ข้อแรก วิเคราะห์ FMEA ประเมินค่าความเชื่อถือได้ และหาว่าหม้อแปลงเครื่องไหนมีผลต่อระบบมากที่สุด ข้อสอง พัฒนาเว็บแอปพลิเคชันที่แสดงดัชนีสุขภาพ อัตราการลดลง ระดับความเสี่ยง และดัชนีความสำคัญ เพื่อใช้จัดลำดับงานบำรุงรักษา\nขอบเขตคือหม้อแปลง 115/24 kV จำนวน 6 เครื่อง ใช้ประวัติ Service Request ตั้งแต่ปี 2560 และผลทดสอบน้ำมันปี 2567–2569\nสิ่งสำคัญที่ต้องแจ้งคือ หน่วยงานไม่อนุญาตให้เผยแพร่ข้อมูลจริง ตัวเลขทั้งหมดในการนำเสนอนี้จึงคำนวณจากข้อมูลจำลองที่คงโครงสร้างของข้อมูลจริงไว้ค่ะ", "ทฤษฎี: RCM 7 คำถาม & รูปแบบความล้มเหลว": "แนวคิด RCM ตามมาตรฐาน SAE JA1011 เริ่มจากการถามว่าอุปกรณ์ต้องทำหน้าที่อะไร ไม่ใช่เริ่มจากว่าจะซ่อมอะไร โดยตอบคำถาม 7 ข้อตามลำดับ ทางซ้ายสรุปว่าโครงงานนี้ตอบแต่ละข้ออย่างไร [คลิกข้อ 3 หรือข้อ 6 ให้ดู]\nทางขวาเป็นรูปแบบความล้มเหลว 6 แบบจากงานของ Nowlan และ Heap ซึ่งแสดงว่าความล้มเหลวจำนวนมากไม่ได้ขึ้นกับอายุ การทำ PM ตามรอบเวลาจึงไม่ได้ช่วยเสมอไป ต้องเลือกงานตามรูปแบบความล้มเหลวและสภาพจริงค่ะ", "ความเชื่อถือได้: วิธีคำนวณ": "ค่าความเชื่อถือได้คำนวณจากการแจกแจงแบบไวบูลล์ เพราะค่า β จากข้อมูลได้ 1.36 มากกว่า 1 แปลว่าอัตราการขัดข้องเพิ่มตามเวลา โดยนับเฉพาะงาน CM ระดับ Priority 1 เป็นตัวแทนการขัดข้อง\nเนื่องจากโหลดสูงสุดของคอต่อ 95 MVA และแพรกษา 90 MVA หม้อแปลง 60 MVA เครื่องเดียวรับไม่ไหว แต่ละสถานีจึงต้องมีหม้อแปลงทำงานอย่างน้อย 2 ใน 3 เครื่อง และทั้งระบบต่อแบบอนุกรม เพราะทุกสถานีต้องจ่ายไฟได้\nสุดท้ายใช้ Criticality Importance หรือ IC บอกว่าถ้าระบบล้ม มีโอกาสเท่าไรที่เครื่องนั้นเป็นต้นเหตุค่ะ", "ดัชนีสุขภาพ: วิธีคำนวณ": "ดัชนีสุขภาพตามวิธีของ Tamma ประกอบด้วย 3 ปัจจัย คือ Faults Factor จากก๊าซและ Duval Triangle, Oil Quality Factor จากคุณภาพน้ำมัน และ Paper Condition Factor จากสภาพกระดาษฉนวน โดยกระดาษฉนวนมีน้ำหนักมากที่สุด 43.6%\nแต่ละปัจจัยได้เกรด A ถึง E แล้วนำมาคิดเป็นคะแนนเต็ม 100 เช่น KO-TR.1 ได้ 43.4 คือระดับแย่\nจุดเด่นของวิธีนี้คือนำอัตราการลดลงของ HI มาใช้ด้วย ทำให้รู้ว่าเครื่องไหนเสื่อมเร็ว ไม่ใช่ดูแค่ค่า ณ วันทดสอบค่ะ\nเปรียบเทียบง่ายๆ คือ ประวัติครอบครัวบอกความเสี่ยงอนาคต แต่ต้องเจาะเลือดเพื่อรู้สุขภาพวันนี้ เลือดของหม้อแปลงคือน้ำมัน ผล DGA 3 ปีกระจายอยู่หลายแหล่ง กระบวนการ ETL จึงดึง ทำความสะอาด และโหลดเข้าฐานเดียวก่อนคำนวณค่ะ\n[ตัวอย่างคำนวณ ไว้ตอบถ้ามีคนถาม] KO-TR.1 ได้ FF = E, OQF = A, PCF = C คิดเป็น (0×0.348 + 4×0.216 + 2×0.436) ÷ 4 × 100 = 43.4 ระดับ P ค่ะ", "FMEA และการเลือกงาน": "FMEA ใช้ค่า RPN เท่ากับ S คูณ O คูณ D สิ่งที่โครงงานปรับคือค่า O ซึ่งปกติกำหนดจากความถี่ในอดีต แต่ความล้มเหลวของระบบฉนวนเกิดน้อยครั้งจึงไม่มีสถิติพอ จึงกำหนดจากระดับผลทดสอบน้ำมันล่าสุดแทน ซึ่งเป็นการประมาณเชิงคุณภาพ\nจากนั้นระบบเสนอประเภทงานจากระดับ RPN และคะแนน D เกณฑ์ 18 กับ 40 เป็นเกณฑ์เบื้องต้นที่ผู้จัดทำกำหนด และ RPN ไม่ใช่เกณฑ์เดียวตามหลัก RCM งานทุกรายการจึงต้องให้วิศวกรยืนยันก่อนเข้าแผนค่ะ", "ผล: ความเชื่อถือได้และ IC": "จาก Service Request 350 รายการ มีงาน CM Priority 1 ที่นับเป็นการขัดข้อง 47 ครั้ง ได้ค่า β เท่ากับ 1.36 ซึ่งมากกว่า 1 สะท้อนว่าอัตราการเกิดงานซ่อมแก้ไขเร่งด่วนเพิ่มขึ้นตามระยะเวลาที่เดินเครื่องนับจากการซ่อมครั้งก่อนหน้า (ไม่ใช่ตามอายุสะสมของอุปกรณ์)\nที่ 1 ปี ค่าความเชื่อถือได้ของระบบเท่ากับ 0.1801 สถานีแพรกษาต่ำกว่าคอต่อ จึงเป็นตัวกำหนดระบบ และ PR-TR.1 มีค่า IC สูงสุด 20.3%\n[เลื่อนแถบเวลาไป 1 เดือนและ 5 ปี] ที่ 1 เดือนระบบมีค่า 0.9957 แต่ยิ่งระยะเวลายาว ค่าก็ลดลงเร็วค่ะ", "ผล: ดัชนีสุขภาพ HI": "กราฟนี้แสดงค่า HI ทุก 6 เดือนของทั้ง 6 เครื่อง [คลิกปิดเส้นอื่นให้เหลือ KO-TR.1] KO-TR.1 ลดลงจาก 78.2 เหลือ 43.4 คิดเป็นอัตราการลดลง 11.94 คะแนนต่อปี และอยู่ในระดับความเสี่ยงสูงมาก เพราะก๊าซ C2H4 และ CH4 สูงและเพิ่มขึ้นต่อเนื่อง Duval Triangle อ่านได้โซน T3 คือความร้อนผิดปกติเกิน 700 องศา ระบบจึงให้เก็บน้ำมันตรวจทุก 2 สัปดาห์\nส่วน KO-TR.3 มีอัตราติดลบ คือ HI ดีขึ้น เพราะมีการกรองน้ำมันค่ะ", "ผล: FMEA 60 รายการ": "FMEA ครอบคลุม 10 รูปแบบความล้มเหลว ใน 6 เครื่อง รวม 60 รายการ พบระดับสูง 7 รายการ ปานกลาง 14 และต่ำ 39 รายการ\nรูปแบบที่น่ากังวลที่สุดคือ FM-01 กระดาษฉนวนเสื่อมสภาพจากความร้อน ซึ่งเสี่ยงสูงใน 5 จาก 6 เครื่อง สูงสุดที่ KO-TR.1 ค่า RPN 75\nเมื่อเลือกประเภทงานได้ CBM ร่วมกับ PM 7 รายการ, CBM 8, PM 12 และใช้งานจนเสีย 33 รายการ ซึ่งวิศวกรต้องยืนยันก่อนค่ะ", "ผล: แผน PM เดิม vs ใหม่": "ในด้าน KPI ของแผนบำรุงรักษา แผนใหม่ไม่ได้ลดงานเพียงอย่างเดียว แต่ปรับทั้งเพิ่มขึ้นและลดลงตามความเสี่ยงค่ะ ในส่วนที่เพิ่มขึ้น รายการความเสี่ยงสูง 7 รายการถูกเพิ่มความถี่การติดตาม DGA และ 2-FAL จากทุก 12 เดือนเป็นทุก 6 เดือน หรือเพิ่มขึ้นเท่าตัว และเครื่อง KO-TR.1 ต้องเก็บตัวอย่างน้ำมันทุก 2 สัปดาห์\nส่วนที่ลดลงและปรับรูปแบบ คือเปลี่ยน 15 รายการเป็นงานตามสภาพ ยืดรอบ PM ออก 6 รายการ และยกเลิกงานตามรอบในจุดเสี่ยงต่ำ 33 รายการ ทำให้จำนวนครั้งเชิงทฤษฎีรวมลดลงจาก 60 เหลือ 26.75 ครั้งต่อปี หรือลดลงร้อยละ 55.4 ค่ะ\nขอย้ำว่าความถี่ที่ลดลงไม่เท่ากับภาระงานหรือต้นทุนที่ลดลง 26.75 เป็นค่าเชิงทฤษฎี สิ่งที่เกิดขึ้นคือจ่ายตรงจุดมากขึ้น ไม่ใช่จ่ายน้อยลง ต้นทุนจริงต้องติดตามหลังใช้งานค่ะ", "เมทริกซ์ความเสี่ยงและลำดับความสำคัญ": "การจัดลำดับใช้ระดับความเสี่ยงจากเมทริกซ์นี้เป็นหลัก แถวคือค่า HI ปัจจุบัน คอลัมน์คืออัตราการลดลง แล้วจึงใช้ค่า IC อัตราการลดลง และ HI ตามลำดับ\nผลคือ KO-TR.1 ต้องดำเนินการก่อน ทั้งที่ค่า IC อยู่แค่อันดับ 4 ถ้าใช้ IC อย่างเดียว PR-TR.1 จะมาก่อน และถ้าใช้ HI อย่างเดียวก็จะมองไม่เห็นความสำคัญต่อระบบ การรวมทั้ง 3 มิติจึงให้ลำดับที่ครบถ้วนกว่าค่ะ", "เว็บแอปพลิเคชัน RCM Transformer": "ผลงานคือเว็บแอปพลิเคชันที่ rcmweb.online เป็นไฟล์ HTML ไฟล์เดียว ใช้ได้ทั้งคอมพิวเตอร์และมือถือ รองรับภาษาไทยและอังกฤษ\nการใช้งานเรียงตาม 6 ขั้นตอนทางขวา ผลของแต่ละขั้นส่งต่อให้ขั้นถัดไป และคำนวณใหม่อัตโนมัติเมื่อนำเข้าผลแล็บหรือ Service Request ใหม่ [คลิกแท็บมือถือ]\nหน้าหลักแสดงความเชื่อถือได้ของระบบ 1 ปี เท่ากับ 0.1801 ตรงกับผลในบทที่ 4 ค่ะ", "ผลการตรวจสอบและประเมิน": "หน้านี้สรุป KPI หลักทั้ง 4 ด้านค่ะ ด้านที่หนึ่ง ค่า HI ในกรณีจำลองของ KO-TR.3 หลังกรองน้ำมันดีขึ้นจาก 51.1 เป็น 78.2 เพิ่มขึ้น 27.1 คะแนน หรือร้อยละ 53.0 เปลี่ยนระดับสภาพจาก C เป็น G และทำให้ค่า RPN ลดลง ทั้งนี้ขอย้ำว่าเป็นสถานการณ์จำลองเพื่อทดสอบระบบ ส่วนแนวโน้ม HI จริงของทุกเครื่องต้องติดตามหลังนำแผนไปใช้ค่ะ\nด้านที่สอง ความถี่แผนบำรุงรักษาลดลงร้อยละ 55.4 ด้านที่สาม เวลาทบทวนแผนลดลงร้อยละ 79.2 จาก 201.8 เหลือ 42 นาทีต่อเครื่อง และด้านที่สี่ ผลประเมินตรงความเห็นวิศวกรร้อยละ 94.4 ค่ะ", "ผลของการปรับปรุงวิธีการ": "หน้านี้แสดงว่าการเปลี่ยนนิยามการขัดข้องและวิธีคำนวณเปลี่ยนผลมาก [คลิกแต่ละปุ่มจากซ้ายไปขวา] วิธีเดิม λ เท่ากับ r หาร T ได้ค่าระบบ 0.1949 แต่ไม่ได้ใช้เวลาจริงระหว่างการขัดข้อง พอนับ CM ทุก Priority เหลือ 0.0048 และ IC แยกลำดับไม่ได้ เพราะรวมงานทั่วไปที่ไม่ใช่การขัดข้อง จึงนับเฉพาะ Priority 1 ซึ่งเป็นตัวแทนเหตุขัดข้อง ไม่ได้แปลว่าหยุดจ่ายไฟทุกครั้ง ได้ 0.1262\nสุดท้ายเปลี่ยนเป็นไวบูลล์ได้ 0.1801 เหตุผลมาจากข้อมูล คือ β เท่ากับ 1.36 มากกว่า 1 และจุดเข้ากับเส้นตรงดี R² 0.970 แปลว่าอัตราขัดข้องเพิ่มตามเวลา ไม่ใช่แค่เพราะหน่วยงานเปลี่ยนวิธี ข้อจำกัดคือใช้ β ร่วมทั้งกลุ่ม สมมติว่าซ่อมแล้วเหมือนใหม่ และยังไม่ได้ทดสอบเทียบการแจกแจงอื่นอย่างเป็นทางการค่ะ", "สรุปและข้อเสนอแนะ": "สรุปแยกเป็น 3 ส่วน ด้านการพัฒนาระบบ ได้ระบบสนับสนุนการตัดสินใจที่รวมสภาพ แนวโน้ม และความสำคัญต่อระบบ โดยให้วิศวกรเป็นผู้ยืนยัน ด้านการทดสอบระบบ คำนวณตรงกับ Excel และแจ้งควรทบทวนได้ถูกต้อง และด้านข้อมูลจำลอง ระบบเลือกประเภทและความถี่ของงานตามความเสี่ยง\nสิ่งที่ยังสรุปไม่ได้คือแผนใหม่ลดความเสี่ยงจริงหรือไม่ เพราะยังไม่ได้นำไปปฏิบัติ\nข้อจำกัดคือผลทั้งหมดมาจากข้อมูลจำลอง ใช้ β ค่าเดียวทั้งกลุ่ม นับ CM Priority 1 เป็นตัวแทนซึ่งทำให้ค่า R(t) ต่ำกว่าโอกาสไม่เสียถาวร HI ดูเฉพาะระบบฉนวน และบทบาทผู้ใช้ยังไม่ใช่ระบบควบคุมสิทธิ์ ส่วนข้อเสนอแนะจัดเป็น 3 ระยะค่ะ ระยะเร่งด่วนคือปรับการบันทึกสถานะดับไฟใน SR และยืนยันเกณฑ์กับวิศวกร ระยะกลางคือเพิ่มการประเมิน OLTC บูชชิ่ง พัดลม และมิติต้นทุน และระยะยาวคือพัฒนาฐานข้อมูลกลาง เชื่อม CMMS และใช้แบบจำลอง Crow-AMSAA ค่ะ", "ประโยชน์ที่ได้รับ & SDGs": "ประโยชน์ที่ได้รับแบ่งเป็น 2 ส่วนค่ะ ส่วนที่เกิดขึ้นแล้วคือได้เว็บแอป RCM CORE ที่ใช้งานผ่านเบราว์เซอร์ได้ทันที พร้อมกรอบเกณฑ์เชื่อมผลแล็บกับ FMEA และตรวจสอบย้อนกลับได้ทุกขั้น ส่วนที่คาดว่าจะได้รับเมื่อนำไปใช้งานจริงคือช่วยลดเวลาทบทวนแผน PM จัดสรรทรัพยากรไปเครื่องเสี่ยงสูงได้ตรงจุด และลดงานตามรอบที่ไม่จำเป็น ซึ่งต้องติดตามผลลดภาระงานและต้นทุนจริงหลังใช้งานค่ะ\nโครงงานยังสอดคล้องกับ SDG 9 และ SDG 12 ค่ะ", "ปัญหาอุปสรรค & สิ่งที่ได้เรียนรู้": "ปัญหาหลักคือข้อมูลภายในเผยแพร่ไม่ได้ ข้อมูลกระจายหลายแหล่ง ผล DGA มีแค่ 3 ปี และเกณฑ์ของ Tamma มาจากหม้อแปลง 150 kV ในอินโดนีเซีย จึงต้องปรับและยืนยันกับวิศวกร\nสิ่งที่ได้เรียนรู้มี 5 ข้อ [คลิกพลิกการ์ด 01 และ 02] ที่สำคัญที่สุดคือข้อมูลเป็นตัวกำหนดวิธี และต้องตกลงนิยามก่อนคำนวณ เพราะเกณฑ์การนับงานอย่างเดียวเปลี่ยนผลได้มากค่ะ", "ขอบคุณ / Q&A": "ขอบคุณคณะกรรมการและทุกท่านที่รับฟังค่ะ สามารถสแกน QR เพื่อทดลองใช้เว็บแอปพลิเคชันได้ โดยข้อมูลตัวอย่างบนเว็บเป็นชุดสาธิต ส่วนผลในรายงานได้จากการนำเข้าข้อมูลจำลองของสถานีคอต่อและแพรกษา\nยินดีรับคำถามและข้อเสนอแนะค่ะ", "ทฤษฎี: การตัดสินใจและ DSS": "ทฤษฎีที่สองคือทฤษฎีการตัดสินใจและระบบสนับสนุนการตัดสินใจ หรือ DSS ค่ะ\nตามแนวคิดของ Simon การตัดสินใจมี 4 ขั้น [ชี้ทีละกล่อง] ขั้นรวบรวมข้อมูลคือคำนวณ HI และ R(t) จากผลแล็บและ CMMS ขั้นออกแบบคือ FMEA ขั้นเลือกคือตรรกะ RCM และการจัดลำดับ ส่วนขั้นนำไปปฏิบัติอยู่นอกขอบเขตของโครงงาน\nปัญหานี้เป็นปัญหากึ่งมีโครงสร้าง เพราะค่าต่างๆ คำนวณด้วยสูตรได้ แต่การยืนยันสภาพและเลือกงานยังต้องใช้ดุลยพินิจของวิศวกร DSS จึงเหมาะที่สุด คือระบบเสนอ แต่วิศวกรเป็นผู้ตัดสิน\nในการตัดสินใจหลายเกณฑ์ โครงงานใช้ 3 วิธี: ถ่วงน้ำหนักสำหรับ HI, เรียงตามเกณฑ์สำหรับการจัดลำดับ คือดูความเสี่ยงก่อนแล้วจึงดู IC และแผนภูมิตัดสินใจสำหรับเลือกประเภทงาน", "ช่องว่างงานวิจัย": "จากงานวิจัยทั้ง 17 เรื่อง ดิฉันพบช่องว่าง 3 เรื่องค่ะ\nเรื่องแรก การประเมิน HI ส่วนใหญ่ดูแค่ค่า ณ วันทดสอบ ไม่ดูว่าเสื่อมเร็วแค่ไหน โครงงานจึงใช้วิธีของ Tamma ที่มีอัตราการลดลง\nเรื่องที่สอง ผลประเมินสภาพไม่ได้เชื่อมกับ FMEA ทำให้รู้ว่าเครื่องไหนแย่ แต่ไม่รู้ว่าควรทำงานอะไร โครงงานจึงนำผลแล็บมากำหนดคะแนน O ใน FMEA\nเรื่องที่สาม งานที่ทำเป็นแดชบอร์ดยังไม่นำความสำคัญของหม้อแปลงในระบบมาจัดลำดับ โครงงานจึงใช้ RBD แบบ 2 ใน 3 กับค่า IC\nสิ่งที่อยากย้ำคือ โครงงานไม่ได้คิดสูตรใหม่ แต่นำเครื่องมือที่มีอยู่มาเชื่อมกันให้ครบ ซึ่งจะเห็นในหน้าถัดไปค่ะ", "การเชื่อมโยงทฤษฎี": "หน้านี้สรุปว่าทฤษฎีทั้งหมดเชื่อมกันอย่างไรค่ะ การวางแผนบำรุงรักษาต้องตอบ 3 คำถาม และแต่ละคำถามมีทฤษฎีของตัวเอง\n[กดเล่าทีละขั้น] คำถามที่ 1 เครื่องไหนสำคัญต่อระบบ ใช้ Service Request คำนวณความเชื่อถือได้ด้วย Weibull และ RBD แบบ 2 ใน 3 ได้ค่า IC\nคำถามที่ 2 เครื่องไหนสภาพแย่และเสื่อมเร็ว ใช้ผลทดสอบน้ำมัน ผ่าน Duval และ Health Index ของ Tamma ได้ระดับความเสี่ยง\nคำถามที่ 3 ควรทำงานอะไร ใช้ FMEA กับตรรกะการเลือกงานของ RCM ได้ประเภทงาน\nจุดเชื่อมสำคัญคือ ผลแล็บในสายที่ 2 ไปกำหนดคะแนน O ในสายที่ 3 งานที่เลือกจึงขยับตามผลทดสอบล่าสุด\nสุดท้ายรวมสาย 1 กับ 2 เพื่อจัดลำดับเครื่อง โดยดูความเสี่ยงก่อนแล้วจึงดู IC และใช้สาย 3 เลือกงาน ผลคือ KO-TR.1 ต้องทำก่อน ทั้งหมดอยู่ใต้กรอบ RCM และรวมไว้ในเว็บแอปค่ะ", "เปิดเรื่อง: ไฟดับ 1 ชั่วโมง": "ลองนึกถึงนิคมอุตสาหกรรมบางปูค่ะ โรงงานจำนวนมากต้องเดินสายการผลิตตลอด 24 ชั่วโมง หม้อแปลง 115/24 kV ขนาด 60 MVA เปรียบเหมือนหัวใจที่สูบฉีดไฟฟ้าให้โรงงานเหล่านี้ ถ้าหยุดนอกแผนเพียงชั่วโมงเดียว สินค้าที่กำลังผลิตเสียหายและระบบไอทีสะดุด\nแต่วิธีดูแลที่ผ่านมาเหมือนเอารถเข้าศูนย์ทุก 10,000 กิโลเมตร ถึงรอบก็เปลี่ยนถ่ายตามคู่มือ กับรถส่วนตัวอาจแค่เสียเงินบ่อยขึ้น แต่กับหม้อแปลง การทำพร้อมกันทุกเครื่องซ่อนความเสี่ยงไว้ เพราะบางชิ้นส่วนยังดีอีกเป็นปี ขณะที่บางชิ้นเสื่อมเงียบๆ และพังก่อนถึงรอบ จึงเป็นที่มาของการเปลี่ยนมาทำตามความเสี่ยงด้วย RCM ค่ะ", "Weibull: β = 1.36 คืออะไร": "ขออธิบายค่า β ด้วยภาษาง่ายๆ ค่ะ ถ้าดูแค่อายุเฉลี่ย ก็เหมือนบอกว่าคนมีอายุเฉลี่ย 80 ปี แต่ไม่บอกว่าแต่ละช่วงวัยเสี่ยงไม่เท่ากัน กราฟไวบูลล์จึงให้เส้นโค้งอัตราขัดข้องตลอดช่วงเวลา\nถ้า β เท่ากับ 1 โอกาสพังคงที่เหมือนทอยลูกเต๋า แต่ได้ 1.36 แปลว่าโอกาสเกิดงานซ่อมด่วนเพิ่มขึ้นตามเวลา คล้ายร่างกายที่เริ่มแก่ โดยนับจากการซ่อมครั้งก่อน ไม่ใช่อายุสะสม ค่า R² 0.970 แสดงว่าเส้นเข้ากับข้อมูลได้ดีมาก และเมื่อรวมเงื่อนไข 2 ใน 3 ของทั้งสองสถานี ความเชื่อถือได้ของระบบที่ 1 ปีเหลือ 0.1801 หรือประมาณ 18% ค่ะ", "HI เท่ากัน ความเสี่ยงไม่เท่ากัน": "สมมติหม้อแปลงสองเครื่อง วันนี้ HI เท่ากันที่ 70 [ชี้กราฟ] เครื่อง A ค่อยๆ ลดจาก 75 เป็น 72 แล้ว 70 ส่วนเครื่อง B ปีที่แล้วยัง 90 แต่ปีนี้ร่วงเหลือ 70 ถ้าดูแค่วันนี้จะคิดว่าเสี่ยงเท่ากัน แต่จริงๆ B คือระเบิดเวลา\nระบบจึงใช้เส้นถดถอยเชิงเส้นย้อนหลังเพื่อดูความชัน และนำไปกำหนดรอบเก็บน้ำมันครั้งถัดไป ในข้อมูลจำลองจริง KO-TR.1 ลดจาก 78.2 เหลือ 43.4 คือ 11.94 คะแนนต่อปี จึงมีความเสี่ยงสูงมาก ตัวอย่าง A และ B เป็นตัวอย่างสมมติเพื่ออธิบายแนวคิดค่ะ", "ระบบเสนอ วิศวกรตัดสิน: ชวนคิด": "ก่อนจบ ขอย้ำว่า RCM CORE เป็นเครื่องมือสนับสนุนการตัดสินใจ ไม่ใช่ AI ที่ตัดสินแทน ตัวเลขทั้งหมดมาจากข้อมูลจำลอง และวิศวกรหน้างานเป็นผู้ชี้ขาดเสมอ โดยเฉพาะเมื่อระบบแนะนำ BM ซึ่งอาจคุ้มทางเศรษฐศาสตร์ แต่ต้องดูผลต่อความปลอดภัยและไฟดับวงกว้าง\nขอฝากประเด็นชวนคิด ถ้าวันหนึ่งโมเดลพยากรณ์แม่นเกือบสมบูรณ์ การตัดสินใจด้วยสัญชาตญาณอย่างเดียวจะเสี่ยงเกินไปหรือไม่ และการไม่เชื่อ AI จะถูกมองว่าประมาทหรือเปล่า เทคโนโลยีควรเสริมศักยภาพมนุษย์ ไม่ใช่ลดความรับผิดชอบค่ะ", "โฟลว์การทำงานเดิมและปัญหาที่พบ": "ภาพนี้เปรียบเทียบโฟลว์การทำงานเดิมกับแนวทางใหม่ค่ะ ในกระบวนการเดิม ข้อมูลประวัติซ่อมอยู่ใน CMMS ส่วนผลแล็บน้ำมันแยกอยู่ใน Excel ทำให้เวลาประเมินสภาพต้องดูค่าเดี่ยว ณ วันตรวจ ไม่เห็นอัตราการเสื่อม และกำหนดแผน PM รอบเวลาเดียวกันคือทุก 12 เดือนเหมือนกันทั้ง 6 เครื่อง ใช้เวลาทบทวนแผนด้วยมือเฉลี่ยถึง 201.8 นาทีต่อเครื่อง\nจึงเป็นที่มาของการปรับโฟลว์ใหม่ผ่านเว็บแอป RCM CORE ที่รวมข้อมูล คำนวณความเสี่ยง 3 มิติพร้อมกัน และจัดลำดับงานได้ในที่เดียวค่ะ", "งานวิจัยที่เกี่ยวข้อง": "ดิฉันทบทวนงานวิจัยทั้งหมด 17 เรื่อง แต่ขอนำเสนอเฉพาะ 6 เรื่องที่เป็นต้นแบบหรือเชื่อมกับโครงงานโดยตรงค่ะ งานหลักคือ Tamma และคณะ ปี 2021 ที่ใช้ทั้งค่า HI และอัตราการลดลง ซึ่งเป็นแบบจำลองหลัก งานของ Schneider ที่แสดงแต่ละปัจจัยแยกกัน และ Duval กับ Lamarre ที่เสนอ Pentagon คู่กับ Triangle\nด้าน FMEA ใช้งานของ Bian และคณะเป็นแนวทางแบ่งส่วนประกอบหม้อแปลง งานของ Bertling และคณะบอกว่าต้องรู้ก่อนว่าอุปกรณ์ไหนสำคัญต่อระบบ จึงเป็นที่มาของดัชนี IC และงานในไทยที่ใกล้ที่สุดคือการแสดง HI บนแดชบอร์ดออนไลน์ ซึ่งโครงงานนี้ต่อยอดให้วิศวกรนำเข้าข้อมูลและยืนยันงานได้เองค่ะ", "กรอบแนวคิดและขั้นตอน": "จากกรอบทฤษฎีในหน้าที่แล้ว ดิฉันแปลงเป็นขั้นตอนการทำงาน 5 ขั้นค่ะ\nขั้นตอนการดำเนินงานมี 5 ขั้น เริ่มจากรวบรวมและจัดรูปแบบข้อมูล จากนั้นคำนวณค่าความเชื่อถือได้ ประเมินดัชนีสุขภาพ วิเคราะห์ FMEA เพื่อเลือกประเภทงาน และสุดท้ายรวมทุกอย่างไว้ในเว็บแอปพลิเคชัน\nแต่ละเครื่องมือตอบคำถามคนละข้อ ค่า IC บอกว่าเครื่องนี้สำคัญต่อระบบแค่ไหน ค่า HI บอกว่าตอนนี้สุขภาพเป็นอย่างไรและแย่ลงเร็วเท่าไร ส่วน RPN บอกว่าควรทำงานอะไรและถี่แค่ไหนค่ะ", "กระบวนการพัฒนา 10 รอบ": "วิธีการทั้งหมดไม่ได้ได้มาในครั้งเดียว แต่ปรับทั้งหมด 10 รอบ วงกลมเส้นทึบคือขั้นตอนการดำเนินงาน ส่วนเส้นประคือรอบที่ทดลองและแก้ปัญหา [กดเล่นอัตโนมัติ หรือคลิกรอบที่ 6 และ 8]\nตัวอย่างเช่น รอบที่ 6 ค่า O ตามความถี่ใช้ไม่ได้เพราะข้อมูลน้อย จึงเปลี่ยนมาใช้ระดับผลทดสอบน้ำมัน บทเรียนคือใช้ตัวแทนที่ข้อมูลรองรับและเขียนข้อจำกัดให้ชัด รอบที่ 8 เมื่อนับงาน CM ทุก Priority ค่าความเชื่อถือได้ของระบบเหลือ 0.0048 จนแยกลำดับไม่ได้ จึงนับเฉพาะ Priority 1 ซึ่งเป็นงานเร่งด่วนที่ใกล้นิยามการขัดข้องที่สุด และเปลี่ยนเป็นไวบูลล์เพราะข้อมูลได้ β มากกว่า 1 บทเรียนคือต้องตกลงนิยามก่อนคำนวณ\nข้อสังเกตคือปัญหาส่วนใหญ่ไม่ได้มาจากสูตร แต่มาจากข้อมูลที่มีไม่ตรงกับที่ทฤษฎีต้องการค่ะ", "Duval Triangle vs Pentagon": "ระบบแสดงผลจาก Duval Triangle 1 และ Duval Pentagon คู่กัน 5 จาก 6 เครื่องให้ผลตรงกัน ยกเว้น PR-TR.3 ที่สามเหลี่ยมอ่านได้โซน T1 แต่ห้าเหลี่ยมอ่านได้โซน S\nสาเหตุคือก๊าซ H2 สูงถึง 175 ppm ซึ่งสามเหลี่ยมไม่ได้ใช้ก๊าซตัวนี้ เมื่อสองวิธีไม่ตรงกัน ระบบจะแนะนำให้ทดสอบเพิ่ม เช่น วัดดิสชาร์จบางส่วน ก่อนสรุปสภาพค่ะ"};
+const NOTES={"ปก": "สวัสดีค่ะ ดิฉันนางสาวปาณิสรา ประเสริฐวานิช นักศึกษาสาขาวิศวกรรมอุตสาหการและการจัดการ วันนี้จะนำเสนอโครงงานสหกิจศึกษาเรื่อง การพัฒนาเว็บแอปพลิเคชันเพื่อสนับสนุนการตัดสินใจบำรุงรักษาหม้อแปลงไฟฟ้ากำลังตามแนวคิด RCM สำหรับสถานีย่อยในเขตนิคมอุตสาหกรรมบางปู ของการไฟฟ้านครหลวง โดยมีผู้ช่วยศาสตราจารย์ ดร.สุพัฒตรา ศรีญาณลักษณ์ เป็นอาจารย์ที่ปรึกษาค่ะ", "เปิดเรื่อง: ไฟดับ 1 ชั่วโมง": "ลองนึกถึงนิคมอุตสาหกรรมบางปูค่ะ โรงงานจำนวนมากต้องเดินสายการผลิตตลอด 24 ชั่วโมง โดยมีหม้อแปลง 115/24 kV ขนาด 60 MVA เป็นเหมือนหัวใจที่สูบฉีดไฟฟ้าให้โรงงานเหล่านี้ ถ้าหยุดนอกแผนเพียงชั่วโมงเดียว สินค้าที่กำลังผลิตเสียหาย ระบบไอทีสะดุด\nแต่วิธีดูแลที่ผ่านมาเหมือนการเอารถเข้าศูนย์ทุก 10,000 กิโลเมตร ถึงรอบก็เปลี่ยนถ่ายตามคู่มือ กับรถส่วนตัวอาจแค่เสียเงินบ่อยขึ้น แต่กับหม้อแปลง การทำพร้อมกันทุกเครื่องซ่อนความเสี่ยงไว้ เพราะบางชิ้นส่วนยังดีอีกเป็นปี ขณะที่บางชิ้นเสื่อมเงียบๆ แล้วพังก่อนถึงรอบ ถึงเวลาเปลี่ยนจากทำตามปฏิทินเป็นทำตามความเสี่ยง ลองดูว่าวันนี้เราทำงานกันอย่างไรค่ะ", "โฟลว์การทำงานเดิมและปัญหาที่พบ": "ภาพนี้เปรียบเทียบโฟลว์เดิมกับแนวทางใหม่ค่ะ [ชี้แถวบน] ในกระบวนการเดิม ประวัติซ่อมอยู่ใน CMMS ส่วนผลแล็บน้ำมันแยกอยู่ใน Excel เวลาประเมินสภาพจึงดูได้แค่ค่าเดี่ยว ณ วันตรวจ ไม่เห็นอัตราการเสื่อม แล้วกำหนด PM รอบเดียวกันคือทุก 12 เดือนให้ทั้ง 6 เครื่อง ผลคือต้องใช้เวลาทบทวนแผนด้วยมือเฉลี่ย 201.8 นาทีต่อเครื่อง และทำเกินในจุดที่ยังดี ขณะที่จุดเสี่ยงถูกมองข้าม\n[ชี้แถวล่าง] เราจึงปรับโฟลว์ผ่านเว็บแอป RCM CORE ที่รวมข้อมูลไว้ที่เดียว คำนวณความเสี่ยง 3 มิติพร้อมกัน และจัดลำดับงานให้ ทำให้ทบทวนแผนเหลือ 42 นาทีต่อเครื่อง ต่อไปเป็นเป้าหมายและขอบเขตของโครงงานค่ะ", "วัตถุประสงค์และขอบเขต": "โครงงานนี้มีวัตถุประสงค์ 2 ข้อ ข้อแรก วิเคราะห์ FMEA ประเมินความเชื่อถือได้ และหาว่าหม้อแปลงเครื่องไหนมีผลต่อระบบมากที่สุด ข้อสอง พัฒนาเว็บแอปพลิเคชันที่แสดงดัชนีสุขภาพ อัตราการลดลง ระดับความเสี่ยง และดัชนีความสำคัญ เพื่อใช้จัดลำดับงาน\nขอบเขตคือหม้อแปลง 115/24 kV จำนวน 6 เครื่อง ที่สถานีคอต่อและแพรกษา ใช้ Service Request ตั้งแต่ปี 2560 และผลน้ำมัน 3 ปี คือ 2567 ถึง 2569 เหตุผลที่เลือกสองสถานีนี้ เพราะจ่ายไฟให้นิคมบางปูที่โหลดหนาแน่น โหลดสูงสุด 95 และ 90 MVA ไฟดับครั้งเดียวกระทบการผลิตโดยตรง และมีข้อมูลพร้อมต่อยอดไปสถานีอื่นได้ ส่วนที่เลือกหม้อแปลง 60 MVA เพราะเป็นอุปกรณ์วิกฤตที่สุดของสถานี ราคาสูง จัดหาทดแทนนาน และติดตามความเสื่อมล่วงหน้าด้วยผลน้ำมันได้\nสิ่งสำคัญที่ต้องแจ้งคือ หน่วยงานไม่อนุญาตให้เผยแพร่ข้อมูลจริง ตัวเลขทั้งหมดจึงคำนวณจากข้อมูลจำลองที่คงโครงสร้างของข้อมูลจริงไว้ ต่อไปเป็นทฤษฎีที่ใช้ค่ะ", "ทฤษฎี: RCM 7 คำถาม & รูปแบบความล้มเหลว": "แนวคิด RCM ตามมาตรฐาน SAE JA1011 เริ่มจากการถามว่าอุปกรณ์ต้องทำหน้าที่อะไร ไม่ใช่เริ่มจากว่าจะซ่อมอะไร โดยตอบคำถาม 7 ข้อตามลำดับ ทางซ้ายสรุปว่าโครงงานนี้ตอบแต่ละข้ออย่างไร [คลิกข้อ 3 หรือข้อ 6 ให้ดู]\nทางขวาเป็นรูปแบบความล้มเหลว 6 แบบจากงานของ Nowlan และ Heap แสดงว่าความล้มเหลวจำนวนมากไม่ได้ขึ้นกับอายุ การทำ PM ตามรอบเวลาจึงไม่ได้ช่วยเสมอไป ต้องเลือกงานตามรูปแบบความล้มเหลวและสภาพจริง แล้วมีใครเคยทำแนวนี้มาก่อนบ้าง ดูต่อไปค่ะ", "งานวิจัยที่เกี่ยวข้อง": "ดิฉันทบทวนงานวิจัยทั้งหมด 17 เรื่อง แต่ขอนำเสนอเฉพาะ 6 เรื่องที่เป็นต้นแบบหรือเชื่อมกับโครงงานโดยตรงค่ะ ด้านดัชนีสุขภาพ งานหลักคือ Tamma และคณะ ปี 2021 ที่ใช้ทั้งค่า HI และอัตราการลดลง ซึ่งเป็นแบบจำลองหลักของเรา งานของ Schneider แสดงแต่ละปัจจัยแยกกัน และ Duval กับ Lamarre เสนอ Pentagon คู่กับ Triangle\nด้าน FMEA ใช้งานของ Bian และคณะเป็นแนวทางแบ่งส่วนประกอบหม้อแปลง งานของ Bertling และคณะบอกว่าต้องรู้ก่อนว่าอุปกรณ์ไหนสำคัญต่อระบบ จึงเป็นที่มาของดัชนี IC และงานไทยที่ใกล้ที่สุดคือการแสดง HI บนแดชบอร์ดออนไลน์ ซึ่งเราต่อยอดให้วิศวกรนำเข้าข้อมูลและยืนยันงานได้เอง งานเหล่านี้ยังเหลือช่องว่างอะไร ดูหน้าถัดไปค่ะ", "ช่องว่างงานวิจัย": "จากงานทั้ง 17 เรื่อง ดิฉันพบช่องว่าง 3 ข้อค่ะ\nข้อแรก การประเมิน HI ส่วนใหญ่ดูแค่ค่า ณ วันทดสอบ ไม่ดูว่าเสื่อมเร็วแค่ไหน เราจึงใช้วิธีของ Tamma ที่มีอัตราการลดลง\nข้อสอง ผลประเมินสภาพไม่เชื่อมกับ FMEA ทำให้รู้ว่าเครื่องไหนแย่ แต่ไม่รู้ว่าควรทำอะไร เราจึงนำผลแล็บมากำหนดคะแนน O ใน FMEA\nข้อสาม แดชบอร์ดเดิมยังไม่ใช้ความสำคัญของหม้อแปลงในระบบจัดลำดับ เราจึงใช้ RBD แบบ 2 ใน 3 กับค่า IC\nสิ่งที่อยากย้ำคือ เราไม่ได้คิดสูตรใหม่ แต่นำเครื่องมือที่มีอยู่มาเชื่อมกันให้ครบ ซึ่งจะเห็นภาพรวมในหน้าถัดไปค่ะ", "การเชื่อมโยงทฤษฎี": "หน้านี้สรุปว่าทฤษฎีทั้งหมดเชื่อมกันอย่างไรค่ะ การวางแผนบำรุงรักษาต้องตอบ 3 คำถาม และแต่ละคำถามมีทฤษฎีของตัวเอง [กดเล่าทีละขั้น]\nคำถามที่ 1 เครื่องไหนสำคัญต่อระบบ ใช้ Service Request คำนวณความเชื่อถือได้ด้วย Weibull และ RBD แบบ 2 ใน 3 ได้ค่า IC คำถามที่ 2 เครื่องไหนสภาพแย่และเสื่อมเร็ว ใช้ผลน้ำมันผ่าน Duval และ Health Index ของ Tamma ได้ระดับความเสี่ยง คำถามที่ 3 ควรทำงานอะไร ใช้ FMEA กับตรรกะเลือกงานของ RCM ได้ประเภทงาน\nจุดเชื่อมสำคัญคือ ผลแล็บในสายที่ 2 ไปกำหนดคะแนน O ในสายที่ 3 งานที่เลือกจึงขยับตามผลล่าสุด สุดท้ายรวมสาย 1 กับ 2 เพื่อจัดลำดับเครื่อง ดูความเสี่ยงก่อนแล้วจึงดู IC และใช้สาย 3 เลือกงาน ผลคือ KO-TR.1 ต้องทำก่อน ทั้งหมดอยู่ใต้กรอบ RCM และรวมไว้ในเว็บแอปค่ะ", "กรอบแนวคิดและขั้นตอน": "จากกรอบทฤษฎีในหน้าที่แล้ว ดิฉันแปลงเป็นขั้นตอนการทำงาน 5 ขั้นค่ะ เริ่มจากรวบรวมและจัดรูปแบบข้อมูล จากนั้นคำนวณความเชื่อถือได้ ประเมินดัชนีสุขภาพ วิเคราะห์ FMEA เพื่อเลือกประเภทงาน และสุดท้ายรวมทุกอย่างไว้ในเว็บแอป\nแต่ละเครื่องมือตอบคำถามคนละข้อ ค่า IC บอกว่าเครื่องนี้สำคัญต่อระบบแค่ไหน ค่า HI บอกว่าตอนนี้สุขภาพเป็นอย่างไรและแย่ลงเร็วเท่าไร ส่วน RPN บอกว่าควรทำงานอะไรและถี่แค่ไหน ต่อไปดูทีละขั้นว่าคำนวณอย่างไรค่ะ", "ความเชื่อถือได้: วิธีคำนวณ": "ค่าความเชื่อถือได้คำนวณจาก Weibull โดยใช้ช่วงเวลาระหว่างงานซ่อม (TBF) และนับ CM Priority 1 เป็นตัวแทนเหตุการณ์ เพราะข้อมูลมีข้อจำกัด โดย R(t) หมายถึงความน่าจะเป็นที่จะไม่มีงานแจ้งซ่อมเร่งด่วนระดับ CM Priority 1 ตลอดช่วงเวลา ไม่ใช่ความน่าจะเป็นที่จะไม่เกิดไฟดับ งาน CM P1 ยังรวมงานเร่งด่วนที่ไม่ถึงขั้นไฟดับ เช่น น้ำมันรั่วซึมรหัส T007 ค่า β = 1.36 มากกว่า 1 จึงบ่งชี้ว่าอัตราการเกิดงานซ่อมด่วนเพิ่มขึ้นตามเวลาในแบบจำลอง ไม่ใช่การบอกอายุที่แน่นอนของหม้อแปลง\nเหตุผลที่เลือก Weibull คือรองรับรูปแบบอัตราการขัดข้องที่เปลี่ยนตามเวลาได้ ส่วน β ใช้ร่วมทั้งกลุ่มตามสมมติฐานของโครงงานเนื่องจากจำนวนเหตุการณ์มีจำกัด ค่า R² = 0.970 แสดงความสอดคล้องของเส้นฟิตกับข้อมูลชุดที่ใช้เท่านั้น ไม่ได้พิสูจน์ความแม่นยำในการพยากรณ์กับข้อมูลอนาคต\nคำนวณที่ t=720 ชั่วโมง (1 เดือน) และ 8,760 ชั่วโมง (1 ปี) โดยใช้ β=1.36 ร่วมทั้งกลุ่ม ค่า Rsys ทั้งระบบเท่ากับ 0.9957 ที่ 1 เดือน และ 0.1801 ที่ 1 ปี ซึ่งเป็นไปตามนิยาม CM Priority 1 ข้างต้น ไม่ใช่โอกาสไม่มีไฟดับ\nสำหรับ RBD สมมติให้แต่ละเครื่องเป็นอิสระต่อกัน และสามารถถ่ายโอนโหลดได้ตามเงื่อนไข N-1 โดยแต่ละสถานีต้องมีเครื่องพร้อมใช้งานอย่างน้อย 2 ใน 3 เครื่อง ค่า IC ใช้เปรียบเทียบความสำคัญขององค์ประกอบต่อระบบ ไม่ใช่ยืนยันว่าเครื่องใดเป็นสาเหตุจริงเมื่อเกิดเหตุขัดข้อง", "ดัชนีสุขภาพ: วิธีคำนวณ": "ดัชนีสุขภาพตามแนวทาง Tamma et al. (2021) ประกอบด้วย Faults Factor, Oil Quality Factor และ Paper Condition Factor โดยใช้น้ำหนัก 34.8%, 21.6% และ 43.6% ตามลำดับ น้ำหนักเหล่านี้อ้างอิงแนวทางที่เลือกใช้ ไม่ได้ประมาณใหม่จากข้อมูลจำลองชุดนี้ แต่ละปัจจัยแปลงเป็นเกรด A ถึง E แล้วคำนวณ HI เต็ม 100\nตัวอย่าง KO-TR.1 ได้ FF = E (0), OQF = A (4), PCF = C (2) จึงคำนวณเป็น (0×0.348 + 4×0.216 + 2×0.436) ÷ 4 × 100 = 43.4\nPaper Condition Factor มีน้ำหนักสูงสุดตามชุดน้ำหนักที่เลือกใช้ ส่วนเหตุผลเชิงวิศวกรรมคือสภาพกระดาษฉนวนมีความสำคัญต่ออายุฉนวนและไม่สามารถฟื้นฟูได้ง่ายเหมือนการปรับปรุงคุณภาพน้ำมัน อย่างไรก็ตาม HI ในโครงงานนี้ประเมินเฉพาะระบบฉนวนตามขอบเขตข้อมูลที่มี", "HI เท่ากัน ความเสี่ยงไม่เท่ากัน": "สมมติหม้อแปลงสองเครื่อง วันนี้ HI เท่ากันที่ 70 [ชี้กราฟ] เครื่อง A ค่อยๆ ลดจาก 75 เป็น 72 แล้ว 70 ส่วนเครื่อง B ปีที่แล้วยัง 90 แต่ปีนี้ร่วงเหลือ 70 ถ้าดูแค่วันนี้จะคิดว่าเสี่ยงเท่ากัน แต่จริงๆ B คือระเบิดเวลา\nระบบจึงใช้เส้นถดถอยเชิงเส้นย้อนหลังดูความชัน และนำไปกำหนดรอบเก็บน้ำมันครั้งถัดไป ในข้อมูลจำลองจริง KO-TR.1 ลดจาก 78.2 เหลือ 43.4 คือ 11.94 คะแนนต่อปี จึงมีความเสี่ยงสูงมาก ส่วนตัวอย่าง A และ B เป็นตัวอย่างสมมติเพื่ออธิบายแนวคิด เมื่อรู้ทั้งความเสี่ยงและสภาพแล้ว ควรทำงานอะไร ดูที่ FMEA ค่ะ", "FMEA และการเลือกงาน": "FMEA ใช้ RPN = S×O×D โดย S คือความรุนแรง O คือโอกาสเกิด และ D คือความสามารถในการตรวจพบ สิ่งที่โครงงานปรับคือ O เพราะประวัติการขัดข้องรายรูปแบบมีน้อยเกินกว่าจะประมาณความถี่จริงได้ จึงแบ่ง 10 รูปแบบเป็น 2 กลุ่ม: FM-01 ถึง FM-05 ซึ่งผลทดสอบน้ำมันบ่งชี้ได้ ใช้เกรดผลทดสอบล่าสุดของปัจจัย HI ที่เกี่ยวข้องเป็น Proxy โดย A=1, B=2, C=3, D=4, E=5 และอัปเดตอัตโนมัติเมื่อมีผลแล็บใหม่ ส่วน FM-06 ถึง FM-10 ซึ่งผลน้ำมันบ่งชี้ไม่ได้ ใช้ค่า O ตั้งต้นจากประวัติรหัสความผิดปกติใน CMMS ร่วมกับการประเมินของวิศวกร เช่น FM-08 น้ำมันรั่วซึมที่ซีล/ฐาน O=4 และ FM-09 พัดลม/ปั๊มไม่ทำงาน O=3 คะแนน O จึงเป็นตัวแทนเชิงคุณภาพ ไม่ใช่ความถี่หรือความน่าจะเป็นทางสถิติ\nเกณฑ์ RPN ต่ำกว่า 18, 18–39 และตั้งแต่ 40 เป็นเกณฑ์เบื้องต้นที่ผู้จัดทำกำหนดเพื่อจัดกลุ่มในโครงงาน ไม่ใช่ค่ามาตรฐานสากล และ RPN ไม่ใช่เกณฑ์เดียวในการเลือกงาน ต้องพิจารณา D เงื่อนไขความรุนแรง และข้อกำหนด S=5 ห้าม BM ด้วย งาน BM ต้องผ่าน S<5 และ RPN<18 รวมทั้งต้องให้วิศวกรตรวจสอบและยืนยันก่อนใช้จริง\nหากกรรมการถามคะแนน O ว่าแปลงผลแล็บเป็นตัวเลขแต่ละระดับอย่างไร ให้เปิดตาราง mapping ที่ใช้ในระบบ/รายงานฉบับเต็มประกอบ เพราะไฟล์สไลด์นี้แสดงหลักการ แต่ไม่ได้แสดงรายละเอียด cut-off ของทุกระดับ\n[ไว้ตอบเรื่องเกณฑ์ที่ผู้จัดทำกำหนด ตามเล่มรายงาน] คะแนน S, O, D ใช้เกณฑ์ 5 ระดับตาม MIL-STD-1629A จากหนังสือของวัฒนา เชียงกูลและคณะ ค่า RPN จึงอยู่ระหว่าง 1 ถึง 125 ส่วนเกณฑ์แบ่งระดับ RPN ที่ 18 และ 40 เป็นเกณฑ์ตั้งต้นที่ผู้จัดทำกำหนดเพื่อพัฒนาและสาธิตระบบ ไม่ได้มาจากตารางมาตรฐานโดยตรง จึงให้วิศวกรยืนยันก่อนใช้จริงและผู้ใช้ปรับคะแนนบนเว็บได้ การเลือกประเภทงานใช้ RPN ร่วมกับ D ปรับจากหลักคัดเลือกงานของ RCM และ IEC 60812 โดย D บอกว่าตรวจพบอาการล่วงหน้าได้หรือไม่ ซึ่งแทนคำถามว่างานตามสภาพทำได้ทางเทคนิคหรือไม่ ส่วน RPN บอกว่าความเสี่ยงสูงพอจะคุ้มกับงานบำรุงรักษาหรือไม่ หน่วยงานต้องการให้ระบบเสนองานทุกรูปแบบมาก่อน แล้ววิศวกรยืนยันในที่ประชุม\nกฎเลือกงาน: RPN ตั้งแต่ 40 และ D ไม่เกิน 3 เลือก CBM + PM ถ้า D ตั้งแต่ 4 เลือก PM + FFT, RPN 18–39 และ D ไม่เกิน 3 เลือก CBM ถ้า D ตั้งแต่ 4 เลือก PM, RPN ต่ำกว่า 18 เลือก BM ยกเว้น S เท่ากับ 5 ต้องมี PM อย่างน้อย และถ้า S = 5 กับ O ตั้งแต่ 4 ระบบแจ้งให้พิจารณาออกแบบใหม่หรือเปลี่ยนอุปกรณ์\nตัวอย่าง BM ที่ใช้ได้: FM-08 น้ำมันรั่วซึมเล็กน้อยที่ซีล ตรวจพบง่ายจากการเดินตรวจประจำวัน (D = 1) RPN ต่ำ ถ้ารั่วรุนแรงจนระดับน้ำมันต่ำกว่าเกณฑ์ วิศวกรต้องวางแผนหยุดจ่ายไฟแก้ไขทันที", "กระบวนการพัฒนา 10 รอบ": "วิธีทั้งหมดปรับมา 10 รอบ วงกลมเส้นทึบคือขั้นตอนการดำเนินงาน ส่วนเส้นประคือรอบที่ทดลองและแก้ปัญหา [กดเล่นอัตโนมัติ หรือคลิกรอบที่ 6 และ 8]\nตัวอย่างเช่น รอบที่ 6 ค่า O ตามความถี่ใช้ไม่ได้เพราะข้อมูลน้อย จึงเปลี่ยนมาใช้ระดับผลทดสอบน้ำมัน บทเรียนคือใช้ตัวแทนที่ข้อมูลรองรับและเขียนข้อจำกัดให้ชัด รอบที่ 8 เมื่อนับงาน CM ทุก Priority ค่าความเชื่อถือได้ของระบบเหลือ 0.0048 จนแยกลำดับไม่ได้ จึงนับเฉพาะ Priority 1 ซึ่งใกล้นิยามการขัดข้องที่สุด และเปลี่ยนเป็นไวบูลล์เพราะข้อมูลได้ β มากกว่า 1 บทเรียนคือต้องตกลงนิยามก่อนคำนวณ ข้อสังเกตคือปัญหาส่วนใหญ่ไม่ได้มาจากสูตร แต่มาจากข้อมูลที่ไม่ตรงกับที่ทฤษฎีต้องการ ต่อไปดูผลที่ได้ค่ะ", "ผล: ความเชื่อถือได้และ IC": "จาก Service Request 350 รายการ มีงาน CM Priority 1 ที่นับเป็นการขัดข้อง 47 ครั้ง ได้ค่า β เท่ากับ 1.36 สะท้อนว่าอัตราเกิดงานซ่อมด่วนเพิ่มขึ้นตามระยะเวลาที่เดินเครื่องนับจากการซ่อมครั้งก่อน ไม่ใช่ตามอายุสะสมของอุปกรณ์\nที่ 1 ปี ความเชื่อถือได้ของระบบเท่ากับ 0.1801 สถานีแพรกษาต่ำกว่าคอต่อ จึงเป็นตัวกำหนดระบบ และ PR-TR.1 มีค่า IC สูงสุด 20.3% คือถ้าเครื่องนี้ล้ม จะลากทั้งสถานีตาม [เลื่อนแถบเวลาไป 1 เดือนและ 5 ปี] ที่ 1 เดือนระบบมีค่า 0.9957 แต่ยิ่งเวลานาน ค่าก็ลดลงเร็ว ต่อไปคือสภาพจริงของแต่ละเครื่องค่ะ", "ผล: ดัชนีสุขภาพ HI": "กราฟนี้แสดงค่า HI ทุก 6 เดือนของทั้ง 6 เครื่อง [คลิกปิดเส้นอื่นให้เหลือ KO-TR.1] KO-TR.1 ลดจาก 78.2 เหลือ 43.4 คิดเป็น 11.94 คะแนนต่อปี อยู่ในระดับความเสี่ยงสูงมาก เพราะก๊าซ C2H4 และ CH4 สูงและเพิ่มต่อเนื่อง Duval Triangle อ่านได้โซน T3 คือความร้อนผิดปกติเกิน 700 องศา ระบบจึงให้เก็บน้ำมันตรวจทุก 2 สัปดาห์ ส่วน KO-TR.3 มีอัตราติดลบ คือ HI ดีขึ้น เพราะมีการกรองน้ำมัน ค่ะ", "Duval Triangle vs Pentagon": "ระบบแสดงผลจาก Duval Triangle 1 และ Duval Pentagon คู่กัน 5 จาก 6 เครื่องให้ผลตรงกัน ยกเว้น PR-TR.3 ที่สามเหลี่ยมอ่านได้โซน T1 แต่ห้าเหลี่ยมอ่านได้โซน S สาเหตุคือก๊าซ H2 สูงถึง 175 ppm ซึ่งสามเหลี่ยมไม่ได้ใช้ก๊าซตัวนี้ เมื่อสองวิธีไม่ตรงกัน ระบบจะแนะนำให้ทดสอบเพิ่ม เช่น วัดดิสชาร์จบางส่วน ก่อนสรุปสภาพ เมื่อรู้ทั้งความสำคัญและสภาพแล้ว มาจัดลำดับกันค่ะ", "เมทริกซ์ความเสี่ยงและลำดับความสำคัญ": "การจัดลำดับใช้ระดับความเสี่ยงจากเมทริกซ์ HI × ΔHI เป็นเกณฑ์หลัก ขั้นแรกประเมินสภาพปัจจุบันร่วมกับอัตราการลดลง ขั้นที่สองใช้ IC เปรียบเทียบความสำคัญต่อระบบภายในกลุ่มความเสี่ยงเดียวกัน และขั้นสุดท้ายให้วิศวกรยืนยันลำดับและแผนดำเนินงาน\nผลคือ KO-TR.1 ต้องดำเนินการก่อน ทั้งที่ค่า IC อยู่แค่อันดับ 4 เพราะอยู่ในกลุ่มความเสี่ยงสูงมาก ขณะที่ PR-TR.1 มี IC 20.3% สูงสุด แต่ไม่ได้อยู่ในกลุ่มความเสี่ยงสูงมาก การใช้ IC เพียงตัวเดียวจึงไม่สะท้อนความเร่งด่วนด้านสภาพอุปกรณ์ ข้อจำกัดคือยังไม่ได้รวมมูลค่าความเสียหายจากไฟดับ (Outage Cost) และช่วงเวลาดับไฟ", "ผล: FMEA 60 รายการ": "FMEA ครอบคลุม 10 รูปแบบความล้มเหลวในหม้อแปลง 6 เครื่อง รวม 60 รายการ พบระดับสูง 7 รายการ ปานกลาง 14 และต่ำ 39 รูปแบบที่น่ากังวลคือ FM-01 กระดาษฉนวนเสื่อมจากความร้อน เสี่ยงสูงใน 5 จาก 6 เครื่อง และสูงสุดที่ KO-TR.1 โดย S=5, O=5, D=3 จึงได้ RPN=75\nการเลือกประเภทงานได้ CBM+PM 7 รายการ, CBM 8 รายการ, PM 12 รายการ และ BM 33 รายการ สำหรับ BM ยืนยันเฉพาะรายการที่ผ่านเงื่อนไขของโครงงาน S<5 และ RPN<18 เท่านั้น ไม่ควรอธิบายว่า BM คุ้มค่ากว่าทุกกรณี เพราะยังไม่มีผลต้นทุนจริง และต้องให้วิศวกรยืนยันก่อนใช้งาน", "ผล: แผน PM เดิม vs ใหม่": "แผนใหม่ปรับทั้งเพิ่มและลดตามความเสี่ยงค่ะ กลุ่มเสี่ยงสูง 7 รายการเพิ่มความถี่ติดตาม DGA และ 2-FAL จากทุก 12 เดือนเป็นทุก 6 เดือน และ KO-TR.1 เก็บตัวอย่างน้ำมันทุก 2 สัปดาห์\nในมิติประเภทและรอบงาน มี 15 รายการเปลี่ยนจาก PM เป็น PdM/CBM, 6 รายการยืดรอบ PM และ 33 รายการเปลี่ยนเป็น BM ภายใต้เงื่อนไขความเสี่ยงต่ำ รวมกับ 6 รายการที่คงเดิมเป็น 60 รายการพอดี กลุ่ม 7 รายการที่เพิ่มความถี่เป็นมิติการติดตามและไม่ควรนำไปบวกซ้ำกับ breakdown 54 รายการที่ปรับรูปแบบและ 6 รายการที่คงเดิม\nจำนวนครั้งเชิงทฤษฎีลดจาก 60 เหลือ 26.75 ครั้งต่อปี คำนวณ (60−26.75)÷60×100 = 55.4% แต่จำนวนครั้งที่ลดลงไม่เท่ากับภาระงานหรือค่าใช้จ่ายที่ลดลง ต้องติดตามชั่วโมงแรงงานและต้นทุนจริงหลังนำแผนไปใช้", "เว็บแอปพลิเคชัน RCM Transformer": "ผลงานคือเว็บแอปพลิเคชันที่ rcmweb.online เป็นไฟล์ HTML ไฟล์เดียว ใช้ได้ทั้งคอมพิวเตอร์และมือถือ รองรับภาษาไทยและอังกฤษ การใช้งานเรียงตาม 6 ขั้นตอนทางขวา ผลของแต่ละขั้นส่งต่อขั้นถัดไป และคำนวณใหม่อัตโนมัติเมื่อนำเข้าผลแล็บหรือ Service Request ใหม่ [คลิกแท็บมือถือ] หน้าหลักแสดงความเชื่อถือได้ของระบบ 1 ปี เท่ากับ 0.1801 ตรงกับผลที่เสนอไปแล้ว ต่อไปคือผลการตรวจสอบค่ะ", "ผลการตรวจสอบและประเมิน": "หน้านี้แยกผลประเมินเป็นคนละความหมายค่ะ หนึ่ง Verification: ผลคำนวณของระบบตรงกับ Excel 132 จาก 132 ค่า เป็นการตรวจสอบการคำนวณ ไม่ได้หมายความว่าระบบพยากรณ์ความขัดข้องได้ถูกต้อง 100%\nสอง Engineering agreement: ระดับสภาพสอดคล้องกับการประเมินของวิศวกร 3 ท่าน (E1–E3) บนหม้อแปลงจำลอง 6 เครื่อง รวม 18 คู่ประเมิน เห็นตรงกัน 17 รายการ คิดเป็น 17/18=94.4% จุดไม่ตรงกันคือ PR-TR.3 โดย E3 เสนอ “เฝ้าระวัง” เพราะข้อมูล HI ย้อนหลังไม่ครบ 3 ปี หากรวม 3 ประเด็นคือสภาพ+ลำดับ+งาน จะมี 54 รายการ เห็นด้วย 49/54=90.7%\nสาม User evaluation: เวลาทบทวนแผนเฉลี่ยลดจาก 201.8 เป็น 42 นาทีต่อเครื่อง จากผู้ทดลอง 5 ราย และความพึงพอใจเฉลี่ย 4.47/5 จากผู้ตอบ 8 ราย\nค่า HI ของ KO-TR.3 หลังกรองน้ำมันจาก 51.1 เป็น 78.2 เป็นกรณีจำลองเพื่อทดสอบการตอบสนองของระบบ ไม่ใช่ผลการทดลองภาคสนาม ส่วนความถี่แผนลด 55.4% เป็นค่าเชิงทฤษฎีและยังไม่ใช่หลักฐานว่าต้นทุนหรือความเสี่ยงจริงลดลง\n[ไว้ตอบตัวเลข ตามเล่มรายงาน] ตัวเลข 132/132 คือจำนวนค่าที่เทียบกับ Excel ใน 7 กลุ่ม (14 + 6 + 3 + 12 + 32 + 5 + 60) ตรงกันทุกค่า ซึ่งยืนยันว่าคำนวณตามสูตรถูกต้อง ไม่ได้ยืนยันความเหมาะสมของแบบจำลองและเกณฑ์ ส่วน 94.4% คือ 17 จาก 18 รายการของระดับสภาพ (6 เครื่อง × วิศวกร 3 ท่าน) เกณฑ์ผ่านคือไม่ต่ำกว่า 80% และเมื่อรวมสภาพ ลำดับ และงานเป็น 49 จาก 54 รายการ (90.7%) ไม่ใช่ความแม่นยำการพยากรณ์", "ปัญหาอุปสรรค & สิ่งที่ได้เรียนรู้": "ปัญหาหลักคือข้อมูลภายในเผยแพร่ไม่ได้ ข้อมูลกระจายหลายแหล่ง ผล DGA มีแค่ 3 ปี และเกณฑ์ของ Tamma มาจากหม้อแปลง 150 kV ในอินโดนีเซีย จึงต้องปรับและยืนยันกับวิศวกร สิ่งที่ได้เรียนรู้มี 5 ข้อ [คลิกพลิกการ์ด 01 และ 02] ที่สำคัญที่สุดคือข้อมูลเป็นตัวกำหนดวิธี และต้องตกลงนิยามก่อนคำนวณ เพราะเกณฑ์การนับงานอย่างเดียวเปลี่ยนผลได้มาก ทั้งหมดนี้นำไปสู่บทสรุปค่ะ", "สรุปและข้อเสนอแนะ": "สรุปผลโดยแยกสิ่งที่พิสูจน์ได้กับสิ่งที่ยังต้องติดตามค่ะ ระบบคำนวณตรงกับ Excel 132/132 ค่า และผลประเมินระดับสภาพสอดคล้องกับวิศวกร 94.4% ในชุดการประเมินที่ใช้ เวลาทบทวนแผนลดจาก 201.8 เป็น 42 นาทีต่อเครื่องในการทดลอง และจำนวนครั้งบำรุงรักษาเชิงทฤษฎีลดจาก 60 เป็น 26.75 ครั้งต่อปี\nอย่างไรก็ตาม ยังสรุปไม่ได้ว่าความเสี่ยงจริงหรือต้นทุนจริงลดลง เพราะยังไม่ได้นำแผนไปปฏิบัติ ข้อมูลผลลัพธ์เป็นข้อมูลจำลอง ใช้ β ร่วมทั้งกลุ่ม และนับ CM Priority 1 เป็นตัวแทนงานขัดข้อง ทำให้ R(t) สะท้อนโอกาสไม่มีงานซ่อมด่วนตามนิยามที่ใช้ ไม่ใช่โอกาสไม่มีความเสียหายทุกประเภท HI ครอบคลุมเฉพาะระบบฉนวน และเว็บยังไม่มีระบบสิทธิ์ผู้ใช้จริง\nข้อเสนอแนะระยะเร่งด่วนคือเพิ่มสถานะดับไฟใน SR และยืนยันเกณฑ์ RPN กับวิศวกร ระยะกลางขยาย HI ไปยัง OLTC บูชชิ่งและพัดลม พร้อมเพิ่มข้อมูลแรงงานและต้นทุน ระยะยาวพัฒนาฐานข้อมูลกลาง เชื่อม CMMS/Online DGA และพิจารณาแบบจำลอง Crow-AMSAA", "ระบบเสนอ วิศวกรตัดสิน: ชวนคิด": "ก่อนจบ ขอย้ำว่า RCM CORE เป็นเครื่องมือสนับสนุนการตัดสินใจ ไม่ใช่ AI ที่ตัดสินแทน ตัวเลขทั้งหมดมาจากข้อมูลจำลอง และวิศวกรหน้างานเป็นผู้ชี้ขาดเสมอ โดยเฉพาะเมื่อระบบแนะนำ BM คือปล่อยใช้จนพังแล้วซ่อม ซึ่งอาจคุ้มทางเศรษฐศาสตร์ แต่ต้องดูผลต่อความปลอดภัยและไฟดับวงกว้าง\nขอฝากให้คิดต่อ ถ้าวันหนึ่งโมเดลพยากรณ์แม่นเกือบสมบูรณ์ การตัดสินใจด้วยสัญชาตญาณอย่างเดียวจะเสี่ยงเกินไปหรือไม่ และการไม่เชื่อ AI จะถูกมองว่าประมาทหรือเปล่า เทคโนโลยีควรเสริมศักยภาพมนุษย์ ไม่ใช่ลดความรับผิดชอบค่ะ", "ขอบคุณ / Q&A": "ขอบคุณคณะกรรมการและทุกท่านที่รับฟังค่ะ สามารถสแกน QR เพื่อทดลองใช้เว็บแอปพลิเคชันได้ ข้อมูลตัวอย่างบนเว็บเป็นชุดสาธิต ส่วนผลในรายงานได้จากข้อมูลจำลองของสถานีคอต่อและแพรกษา ยินดีรับคำถามและข้อเสนอแนะค่ะ"};
 const fmtN=s=>(s||'—').split('\n').filter(x=>x.trim()).map(x=>'<p>'+x.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\[(.*?)\]/g,'<span class="cue">[$1]</span>')+'</p>').join('');
 const nt=document.createElement('div');nt.id='notes';nt.innerHTML='<div class="nh"><span>📝 โน้ตผู้นำเสนอ · สไลด์ <b id="nNo"></b> <span id="nTi"></span></span><div class="nx"><button id="nSm">A−</button><button id="nLg">A+</button><button id="nAll">สคริปต์ทั้งหมด</button><button id="nCl">ปิด (N)</button></div></div><div id="notesBody"></div>';document.body.appendChild(nt);
 const na=document.createElement('div');na.id='notesAll';document.body.appendChild(na);
